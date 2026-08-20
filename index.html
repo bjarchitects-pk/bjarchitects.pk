@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <!-- Google Search Console Verification Meta Tag -->
+    <meta name="google-site-verification" content="YOUR_GSC_VERIFICATION_CODE_HERE" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BJ Architects (Pvt) Ltd | Global Architectural & BIM Studio</title>
+
+    <!-- Meta & SEO Setup for GSC -->
+    <meta name="description"
+        content="Discover premier architectural, 3D BIM modeling, and turnkey construction services by BJ Architects (Pvt) Ltd. 13+ years of excellence across UK, UAE, & KSA.">
+    <meta name="keywords"
+        content="Architectural Design, Turnkey Solutions, 3D BIM Modelling, Luxury Villa Design Dubai, High-Rise Apartments Riyadh, Interior Design London">
+    <meta name="author" content="BJ Architects">
+    <meta property="og:title" content="BJ Architects - Design | Build | Inspire">
+    <meta property="og:description" content="Global Luxury Architectural Studio & Turnkey Project Experts.">
+    <meta property="og:image" content="./Bj logo.jpg">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            DEFAULT: '#D4AF37',
+                            light: '#F3E5AB',
+                            dark: '#AA7C11'
+                        },
+                        darkbg: '#0A0A0B'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- AOS Animation Library CDN -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        /* Custom Glowing & Gold Aesthetic Styles */
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #FFF 0%, #D4AF37 50%, #AA7C11 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gold-border-glow {
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.15);
+        }
+
+        .gold-border-glow:hover {
+            border: 1px solid rgba(212, 175, 55, 0.8);
+            box-shadow: 0 0 25px rgba(212, 175, 55, 0.4);
+        }
+
+        .glass-panel {
+            background: rgba(18, 18, 20, 0.85);
+            backdrop-filter: blur(16px);
+        }
+
+        .video-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: -2;
+            object-fit: cover;
+            filter: brightness(0.6) contrast(1.1);
+            /* Brightness thodi barha di hai */
+        }
+    </style>
+
+    <!-- Structured Data (Schema.org for Global SEO Indexing) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ArchitecturalFirm",
+      "name": "BJ Architects",
+      "image": "./Bj logo.jpg",
+      "telephone": "+923084858052",
+      "email": "bjarchitects.pk@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "PK"
+      },
+      "areaServed": ["UK", "USA", "UAE", "Saudi Arabia", "Australia", "Kenya", "Pakistan"],
+      "description": "Luxury architecture, 3D BIM modelling, interior spatial design, commercial floor plans, and turnkey projects."
+    }
+    </script>
+</head>
+
+<body class="bg-darkbg text-gray-200 font-sans antialiased selection:bg-gold selection:text-black">
+
+    <!-- Ambient Looping Background Video -->
+    <video autoplay loop muted playsinline class="video-bg">
+        <source src="./final bg video 1.mp4" type="video/mp4">
+
+    </video>
+    <!-- FINAL RESULT: Cleanest Possible Video with Light Overlay & White Text -->
+    <!-- Light Overlay: Slight dimming to make text readable, with smooth transition at bottom -->
+    <div
+        style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.55); z-index: -1; pointer-events: none;">
+    </div> <!-- TOP HEADER / CONTACT STRIP -->
+    <div class="bg-black/90 border-b border-gold/20 text-xs py-2 px-6 z-50 relative">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-4">
+            <div class="flex items-center gap-6">
+                <a href="mailto:bjarchitects.pk@gmail.com" class="flex items-center gap-2 hover:text-gold transition">
+                    <i data-lucide="mail" class="w-3.5 h-3.5 text-gold"></i>
+                    bjarchitects.pk@gmail.com
+                </a>
+                <a href="https://wa.me/923084858052" target="_blank"
+                    class="flex items-center gap-2 hover:text-gold transition">
+                    <i data-lucide="phone" class="w-3.5 h-3.5 text-gold"></i>
+                    +92 308 4858052
+                </a>
+            </div>
+            <div class="hidden md:flex items-center gap-4 text-gray-400">
+                <span class="flex items-center gap-1"><i data-lucide="globe" class="w-3.5 h-3.5 text-gold"></i> Global
+                    Architecture Services (UK, UAE, AUS)</span>
+                <span>|</span>
+                <span>13+ Years Experience</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN NAVIGATION -->
+    <nav class="sticky top-0 z-40 glass-panel border-b border-white/10 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex justify-between items-center">
+
+            <!-- Logo Section -->
+            <a href="index.html" class="flex items-center gap-3 group">
+                <img src="./Bj logo.jpg" alt="BJ Architects Logo"
+                    class="h-10 sm:h-12 w-auto object-contain rounded border border-gold/40 group-hover:scale-105 transition duration-300">
+                <div>
+                    <span class="block text-base sm:text-lg font-bold tracking-wider gold-gradient-text uppercase leading-tight">BJ Architects</span>
+                    <span class="block text-[9px] sm:text-[10px] tracking-widest text-gray-400 uppercase">Design | Build | Inspire</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <div class="hidden lg:flex items-center space-x-7 xl:space-x-8 text-sm font-medium">
+                <a href="index.html" class="text-gold font-semibold transition py-1">Home</a>
+                <a href="about.html" class="text-gray-300 hover:text-gold transition py-1">About Us</a>
+                <a href="services.html" class="text-gray-300 hover:text-gold transition py-1">Services</a>
+                <a href="projects.html" class="text-gray-300 hover:text-gold transition py-1">Projects</a>
+                <a href="contact.html" class="text-gray-300 hover:text-gold transition py-1">Contact</a>
+            </div>
+
+            <!-- Header Action CTA & Mobile Toggle -->
+            <div class="flex items-center gap-3">
+                <a href="contact.html"
+                    class="hidden sm:inline-flex px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs font-bold uppercase tracking-wider text-black bg-gradient-to-r from-gold via-gold-light to-gold-dark hover:brightness-110 transition shadow-lg shadow-gold/20">
+                    Get Proposal
+                </a>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle navigation menu"
+                    class="lg:hidden flex items-center justify-center w-10 h-10 rounded-lg border border-gold/30 text-gold hover:border-gold hover:bg-gold/10 transition focus:outline-none">
+                    <svg id="menu-icon-open" class="w-6 h-6 block" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                    <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile & Tablet Menu Dropdown -->
+        <div id="mobile-menu-dropdown" class="hidden lg:hidden border-t border-white/10 bg-[#0d0d10]/95 backdrop-blur-xl px-5 py-4 transition-all duration-300 shadow-2xl">
+            <div class="flex flex-col space-y-1.5">
+                <a href="index.html" class="flex items-center justify-between px-3.5 py-2.5 rounded-lg text-sm font-medium text-gold bg-gold/10 border border-gold/20 transition">
+                    <span>Home</span>
+                    <i data-lucide="chevron-right" class="w-4 h-4 text-gold"></i>
+                </a>
+                <a href="about.html" class="flex items-center justify-between px-3.5 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:text-gold hover:bg-white/5 transition">
+                    <span>About Us</span>
+                    <i data-lucide="chevron-right" class="w-4 h-4 text-gold/50"></i>
+                </a>
+                <a href="services.html" class="flex items-center justify-between px-3.5 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:text-gold hover:bg-white/5 transition">
+                    <span>Services</span>
+                    <i data-lucide="chevron-right" class="w-4 h-4 text-gold/50"></i>
+                </a>
+                <a href="projects.html" class="flex items-center justify-between px-3.5 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:text-gold hover:bg-white/5 transition">
+                    <span>Projects</span>
+                    <i data-lucide="chevron-right" class="w-4 h-4 text-gold/50"></i>
+                </a>
+                <a href="contact.html" class="flex items-center justify-between px-3.5 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:text-gold hover:bg-white/5 transition">
+                    <span>Contact</span>
+                    <i data-lucide="chevron-right" class="w-4 h-4 text-gold/50"></i>
+                </a>
+
+                <div class="pt-3 mt-1 border-t border-white/10 flex flex-col gap-2">
+                    <a href="contact.html" class="w-full text-center py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider text-black bg-gradient-to-r from-gold via-gold-light to-gold-dark hover:brightness-110 transition shadow-lg shadow-gold/20">
+                        Get Proposal
+                    </a>
+                    <a href="https://wa.me/923084858052" target="_blank" class="w-full flex items-center justify-center gap-2 py-2 rounded-xl text-xs font-semibold text-gold border border-gold/30 hover:bg-gold/10 transition">
+                        <i data-lucide="phone" class="w-3.5 h-3.5"></i> +92 308 4858052 (WhatsApp)
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative px-6 py-20">
+        <div class="max-w-5xl mx-auto text-center" data-aos="zoom-in" data-aos-duration="1000">
+            <span
+                class="inline-block px-4 py-1.5 rounded-full glass-panel border border-gold/40 text-xs font-semibold tracking-widest text-gold uppercase mb-6">
+                Architecture • Interior • 3D BIM • Turnkey
+            </span>
+            <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight leading-tight mb-8">
+                <span class="gold-gradient-text">Global Architectural Design, Revit Modeling & Turnkey
+                    Construction</span>
+            </h1>
+            <!-- Paragraph inside subtle inner card -->
+            <div
+                class="max-w-2xl mx-auto bg-black/60 p-6 rounded-xl border border-white/5 transition-all duration-700 hover:shadow-xl hover:-shadow-amber-500/10">
+                <p
+                    class="text-gray-200 text-xs sm:text-sm md:text-base leading-relaxed font-normal animate-[fadeInUp_1s_ease-out_forwards]">
+                    As a premier private limited architecture and engineering firm, <strong>BJ Architects </strong>
+                    brings 13+ years of global excellence across Saudi Arabia, UAE, Australia, and Pakistan. We
+                    specialize in LOD 300 to 500 Revit BIM modeling, high-rise commercial planning, and luxury
+                    residential turnkey construction, delivering precise results both remotely and on-site.
+                </p>
+            </div>
+            <div class="flex flex-wrap justify-center items-center gap-4 mt-6">
+                <a href="projects.html"
+                    class="w-full sm:w-auto px-8 py-4 rounded-full bg-gold text-black font-bold tracking-wide uppercase text-sm hover:bg-gold-light transition gold-border-glow">
+                    Explore Projects
+                </a>
+                <a href="https://www.behance.net/bjarchitects" target="_blank"
+                    class="w-full sm:w-auto px-8 py-4 rounded-full glass-panel border border-white/20 text-white font-semibold tracking-wide uppercase text-sm hover:border-gold transition flex items-center justify-center gap-2">
+                    <i data-lucide="external-link" class="w-4 h-4 text-gold"></i> Live Behance Portfolio
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS STRIP -->
+    <section class="border-y border-gold/20 glass-panel py-10 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center" data-aos="fade-up">
+            <div>
+                <p class="text-4xl font-extrabold gold-gradient-text">13+</p>
+                <p class="text-xs uppercase tracking-widest text-gray-400 mt-2">Years Global Experience</p>
+            </div>
+            <div>
+                <p class="text-4xl font-extrabold gold-gradient-text">250+</p>
+                <p class="text-xs uppercase tracking-widest text-gray-400 mt-2">Projects Delivered</p>
+            </div>
+            <div>
+                <p class="text-4xl font-extrabold gold-gradient-text">7+</p>
+                <p class="text-xs uppercase tracking-widest text-gray-400 mt-2">Target Countries</p>
+            </div>
+            <div>
+                <p class="text-4xl font-extrabold gold-gradient-text">100%</p>
+                <p class="text-xs uppercase tracking-widest text-gray-400 mt-2">Turnkey & Remote Precision</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="py-24 px-6 relative">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl sm:text-5xl font-bold uppercase tracking-wider mb-4">Our Specialized <span
+                        class="gold-gradient-text">Services</span></h2>
+                <div class="max-w-2xl mx-auto bg-black/60 p-4 rounded-xl border border-white/5">
+                    <p class="text-gray-200 max-w-2xl mx-auto text-sm">Comprehensive architectural engineering and
+                        spatial
+                        design crafted for international standards.</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="glass-panel p-8 rounded-2xl gold-border-glow transition duration-300" data-aos="fade-up"
+                    data-aos-delay="100">
+                    <i data-lucide="layers" class="w-10 h-10 text-gold mb-6"></i>
+                    <h3 class="text-xl font-bold mb-3">3D BIM Modelling</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">Parametric Building Information Modelling for
+                        seamless structural accuracy, clashing checks, and execution ease.</p>
+                    <span class="text-xs text-gold font-semibold uppercase tracking-wider">LOD 300 - 500 Ready</span>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="glass-panel p-8 rounded-2xl gold-border-glow transition duration-300" data-aos="fade-up"
+                    data-aos-delay="200">
+                    <i data-lucide="building-2" class="w-10 h-10 text-gold mb-6"></i>
+                    <h3 class="text-xl font-bold mb-3">Commercial & High-Rise</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">Master planning and multi apartment floor plan
+                        layouts engineered for maximum commercial spatial utility.</p>
+                    <span class="text-xs text-gold font-semibold uppercase tracking-wider">Apartments & Plazas</span>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="glass-panel p-8 rounded-2xl gold-border-glow transition duration-300" data-aos="fade-up"
+                    data-aos-delay="300">
+                    <i data-lucide="home" class="w-10 h-10 text-gold mb-6"></i>
+                    <h3 class="text-xl font-bold mb-3">Interior & Turnkey</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">Luxury residential interior execution and
+                        complete turnkey home design services tailored for high-end clientele.</p>
+                    <span class="text-xs text-gold font-semibold uppercase tracking-wider">Bespoke Fit Outs</span>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="glass-panel p-8 rounded-2xl gold-border-glow transition duration-300" data-aos="fade-up"
+                    data-aos-delay="400">
+                    <i data-lucide="trees" class="w-10 h-10 text-gold mb-6"></i>
+                    <h3 class="text-xl font-bold mb-3">Landscape Spatial Design</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">Outdoor living, villa gardens, and urban
+                        public space landscaping integrated with environmental design.</p>
+                    <span class="text-xs text-gold font-semibold uppercase tracking-wider">Exterior Architecture</span>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="glass-panel p-8 rounded-2xl gold-border-glow transition duration-300" data-aos="fade-up"
+                    data-aos-delay="500">
+                    <i data-lucide="compass" class="w-10 h-10 text-gold mb-6"></i>
+                    <h3 class="text-xl font-bold mb-3">Architectural Planning</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">Structural floor plans, elevation renders, and
+                        permit ready architectural drawings for municipal clearance.</p>
+                    <span class="text-xs text-gold font-semibold uppercase tracking-wider">2D/3D Floor Proposals</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED INTERNATIONAL PROJECTS SECTION -->
+    <section class="relative py-20 px-4 sm:px-6 lg:px-8 bg-black/10 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto">
+
+            <!-- Section Title -->
+            <div class="text-center space-y-3 mb-12">
+                <span
+                    class="px-4 py-1.5 rounded-full bg-gold/10 border border-gold/30 text-xs font-bold uppercase tracking-widest text-gold">
+                    Global Portfolio
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white uppercase tracking-tight">
+                    Featured <span class="gold-gradient-text">International Projects</span>
+                </h2>
+                <p class="text-gray-400 text-sm sm:text-base max-w-2xl mx-auto">
+                    High-rise commercial plazas, luxury residential towers, and BIM developments designed for clients in
+                    Saudi Arabia, Australia, UAE, & UK.
+                </p>
+            </div>
+
+            <!-- Projects Grid (7 Render Showcase) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+
+                <!-- Project Card 1 -->
+                <div class="group relative bg-zinc-900/90 rounded-2xl overflow-hidden border border-white/10 hover:border-gold/50 transition-all duration-300 shadow-xl cursor-pointer"
+                    onclick="open3DView('./62.jpg', 'Commercial High-Rise Complex - Riyadh, Saudi Arabia')">
+                    <div class="aspect-video overflow-hidden">
+                        <img src="./62.jpg" alt="Saudi Project"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div
+                        class="p-4 flex justify-between items-center bg-gradient-to-t from-black/60 via-black/50 to-transparent">
+                        <div>
+                            <h4 class="text-white font-bold text-sm">Commercial Complex</h4>
+                            <p class="text-xs text-gold">Riyadh, Saudi Arabia</p>
+                        </div>
+                        <span
+                            class="p-2 rounded-full bg-gold/20 text-gold text-xs font-semibold flex items-center gap-1">
+                            🔍 View
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="group relative bg-zinc-900/90 rounded-2xl overflow-hidden border border-white/10 hover:border-gold/50 transition-all duration-300 shadow-xl cursor-pointer"
+                    onclick="open3DView('./63.jpg', 'Mixed-Use Commercial Plaza - Jeddah')">
+                    <div class="aspect-video overflow-hidden">
+                        <img src="./63.jpg" alt="Saudi Plaza"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-4 flex justify-between items-center">
+                        <div>
+                            <h4 class="text-white font-bold text-sm">Mixed-Use Plaza</h4>
+                            <p class="text-xs text-gold">Jeddah, KSA</p>
+                        </div>
+                        <span class="p-2 rounded-full bg-gold/20 text-gold text-xs font-semibold">🔍 View</span>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="group relative bg-zinc-900/90 rounded-2xl overflow-hidden border border-white/10 hover:border-gold/50 transition-all duration-300 shadow-xl cursor-pointer"
+                    onclick="open3DView('./64.jpg', 'Luxury Commercial Mall - Dammam')">
+                    <div class="aspect-video overflow-hidden">
+                        <img src="./64.jpg" alt="Commercial Mall"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-4 flex justify-between items-center">
+                        <div>
+                            <h4 class="text-white font-bold text-sm">Luxury Shopping Plaza</h4>
+                            <p class="text-xs text-gold">Dammam, KSA</p>
+                        </div>
+                        <span class="p-2 rounded-full bg-gold/20 text-gold text-xs font-semibold">🔍 View</span>
+                    </div>
+                </div>
+
+                <!-- Project Card 4 -->
+                <div class="group relative bg-zinc-900/90 rounded-2xl overflow-hidden border border-white/10 hover:border-gold/50 transition-all duration-300 shadow-xl cursor-pointer"
+                    onclick="open3DView('./65.jpg', 'BIM Facade Engineering')">
+                    <div class="aspect-video overflow-hidden">
+                        <img src="./65.jpg" alt="BIM Facade"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-4 flex justify-between items-center">
+                        <div>
+                            <h4 class="text-white font-bold text-sm">BIM Parametric Facade</h4>
+                            <p class="text-xs text-gold">Commercial Render</p>
+                        </div>
+                        <span class="p-2 rounded-full bg-gold/20 text-gold text-xs font-semibold">🔍 View</span>
+                    </div>
+                </div>
+
+                <!-- Project Card 5 -->
+                <div class="group relative bg-zinc-900/90 rounded-2xl overflow-hidden border border-white/10 hover:border-gold/50 transition-all duration-300 shadow-xl cursor-pointer"
+                    onclick="open3DView('./66.jpg', 'Luxury Apartments Tower - Sydney, Australia')">
+                    <div class="aspect-video overflow-hidden">
+                        <img src="./66.jpg" alt="Australia Tower"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-4 flex justify-between items-center">
+                        <div>
+                            <h4 class="text-white font-bold text-sm">Residential Apartments</h4>
+                            <p class="text-xs text-gold">Sydney, Australia</p>
+                        </div>
+                        <span class="p-2 rounded-full bg-gold/20 text-gold text-xs font-semibold">🔍 View</span>
+                    </div>
+                </div>
+
+                <!-- Project Card 6 -->
+                <div class="group relative bg-zinc-900/90 rounded-2xl overflow-hidden border border-white/10 hover:border-gold/50 transition-all duration-300 shadow-xl cursor-pointer"
+                    onclick="open3DView('./67.jpg', 'High-Rise Residential Development - Melbourne')">
+                    <div class="aspect-video overflow-hidden">
+                        <img src="./67.jpg" alt="Melbourne Tower"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-4 flex justify-between items-center">
+                        <div>
+                            <h4 class="text-white font-bold text-sm">Urban Living Apartments</h4>
+                            <p class="text-xs text-gold">Melbourne, Australia</p>
+                        </div>
+                        <span class="p-2 rounded-full bg-gold/20 text-gold text-xs font-semibold">🔍 View</span>
+                    </div>
+                </div>
+
+                <!-- Project Card 7 -->
+                <div class="group relative bg-zinc-900/90 rounded-2xl overflow-hidden border border-white/10 hover:border-gold/50 transition-all duration-300 shadow-xl cursor-pointer"
+                    onclick="open3DView('./68.jpg', 'Curved Architectural Tower - Brisbane')">
+                    <div class="aspect-video overflow-hidden">
+                        <img src="./68.jpg" alt="Brisbane Tower"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-4 flex justify-between items-center">
+                        <div>
+                            <h4 class="text-white font-bold text-sm">Curved Facade Tower</h4>
+                            <p class="text-xs text-gold">Brisbane, Australia</p>
+                        </div>
+                        <span class="p-2 rounded-full bg-gold/20 text-gold text-xs font-semibold">🔍 View</span>
+                    </div>
+                </div>
+                <!-- Project Card 8 -->
+                <div class="group relative bg-zinc-900/90 rounded-2xl overflow-hidden border border-white/10 hover:border-gold/50 transition-all duration-300 shadow-xl cursor-pointer"
+                    onclick="open3DView('./69.jpg', 'Curved Architectural Tower - Brisbane')">
+                    <div class="aspect-video overflow-hidden">
+                        <img src="./69.jpg" alt="Brisbane Tower"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-4 flex justify-between items-center">
+                        <div>
+                            <h4 class="text-white font-bold text-sm">Curved Facade Tower</h4>
+                            <p class="text-xs text-gold">Brisbane, Australia</p>
+                        </div>
+                        <span class="p-2 rounded-full bg-gold/20 text-gold text-xs font-semibold">🔍 View</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- View All Projects Button (Linked to projects.html) -->
+        <div class="text-center mt-12">
+            <a href="projects.html"
+                class="inline-flex items-center gap-3 px-8 py-4 rounded-full text-sm font-bold uppercase tracking-wider text-black bg-gradient-to-r from-gold via-yellow-400 to-gold hover:brightness-110 transition shadow-xl shadow-gold/20">
+                View All Projects Portfolio &rarr;
+            </a>
+        </div>
+
+        </div>
+    </section>
+
+    <!-- 3D LIGHTBOX MODAL (FOR MOBILE & DESKTOP VIEW) -->
+    <div id="viewModal"
+        class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-xl flex items-center justify-center p-4">
+        <div class="relative max-w-5xl w-full bg-zinc-900 rounded-3xl overflow-hidden border border-gold/40 shadow-2xl">
+            <!-- Close Button -->
+            <button onclick="close3DView()"
+                class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-black/70 text-white hover:text-gold flex items-center justify-center text-xl font-bold border border-white/20">
+                &times;
+            </button>
+            <!-- Modal Content -->
+            <div class="p-2 sm:p-4">
+                <img id="modalImg" src="" alt="View" class="w-full max-h-[75vh] object-contain rounded-2xl">
+                <h3 id="modalTitle" class="text-center text-white font-bold text-lg mt-4 text-gold"></h3>
+            </div>
+        </div>
+    </div>
+    <!-- AUTOMATED PROJECT COST ESTIMATOR (UNIQUE FEATURE) -->
+    <section id="calculator" class="py-20 px-6 border-y border-gold/20 glass-panel">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-10" data-aos="fade-up">
+                <span class="text-xs font-bold uppercase tracking-widest text-gold">Interactive Tool</span>
+                <!-- <h2 class="text-3xl font-bold mt-2">Smart Architectural Cost Estimator</h2> -->
+                <p class="text-gray-400 text-xs mt-2">Get an instant estimated design budget for your project across
+                    global regions.</p>
+            </div>
+
+            <div class="glass-panel p-8 rounded-2xl border border-gold/30" data-aos="zoom-in">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider mb-2 text-gray-300">Project Type</label>
+                        <select id="calcType"
+                            class="w-full bg-black/80 border border-white/20 rounded-lg p-3 text-sm focus:border-gold outline-none">
+                            <option value="1.5">Residential Villa</option>
+                            <option value="2.0">Commercial Plaza / High-Rise</option>
+                            <option value="1.2">Interior Design Only</option>
+                            <option value="1.8">Turnkey Execution Plan</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider mb-2 text-gray-300">Total Area (Sq.
+                            Ft.)</label>
+                        <input type="number" id="calcArea" value="2500"
+                            class="w-full bg-black/80 border border-white/20 rounded-lg p-3 text-sm focus:border-gold outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider mb-2 text-gray-300">Target Region</label>
+                        <select id="calcRegion"
+                            class="w-full bg-black/80 border border-white/20 rounded-lg p-3 text-sm focus:border-gold outline-none">
+                            <option value="USD">USA / Global ($)</option>
+                            <option value="AED">UAE / Middle East (AED)</option>
+                            <option value="GBP">UK / Europe (£)</option>
+                            <option value="PKR">Pakistan (PKR)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="text-center border-t border-white/10 pt-6">
+                    <p class="text-xs text-gray-400 uppercase tracking-widest">Estimated Design & BIM Budget</p>
+                    <p id="calcOutput" class="text-4xl font-extrabold gold-gradient-text my-2">$3,750 USD</p>
+                    <a href="#contact"
+                        class="inline-block mt-4 text-xs uppercase tracking-widest text-gold underline hover:text-white transition">Request
+                        Official Proposal & Floor Plan Sample →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MEAT TEAM SECTION -->
+    <!-- TEAM SECTION WITH TAILWIND CSS -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative px-6 py-20">
+        <div class="max-w-6xl mx-auto text-center">
+
+            <!-- Section Heading -->
+            <h2 class="text-3xl font-bold tracking-wide uppercase text-amber-400 mb-4">Leadership & Core Expertise</h2>
+            <p class="text-gray-400 max-w-2xl mx-auto mb-12">
+                Driven by a vision of global architectural excellence, our leadership team brings decades of
+                international design and structural execution experience.
+            </p>
+
+            <!-- Team Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+
+                <!-- Member 1 -->
+                <div
+                    class="bg-gray-800 p-6 rounded-xl border border-gray-700 shadow-lg hover:border-amber-400 transition-all">
+                    <h3 class="text-xl font-semibold text-white">Akhter Ali</h3>
+                    <p class="text-amber-400 text-sm font-medium mb-3">Founder & Principal Architect</p>
+                    <p class="text-gray-400 text-sm mb-4">
+                        Leading global architectural operations, high-rise planning, and BIM developments with over 13
+                        years of industry leadership.
+                    </p>
+                    <a href="https://www.linkedin.com/in/akhter-ali-2a2a12246/" target="_blank"
+                        class="text-xs font-bold text-amber-400 hover:underline inline-flex items-center gap-1">
+                        View LinkedIn Profile &rarr;
+                    </a>
+                </div>
+
+                <!-- Member 2 -->
+                <div
+                    class="bg-gray-800 p-6 rounded-xl border border-gray-700 shadow-lg hover:border-amber-400 transition-all">
+                    <h3 class="text-xl font-semibold text-white">Khuram Shahzaib</h3>
+                    <p class="text-amber-400 text-sm font-medium mb-3">Head of BIM & Engineering</p>
+                    <p class="text-gray-400 text-sm mb-4">
+                        Specializing in multi-apartment structural integrity, clash detection, and LOD 500 parametric
+                        modeling.
+                    </p>
+                </div>
+
+                <!-- Member 3 -->
+                <div
+                    class="bg-gray-800 p-6 rounded-xl border border-gray-700 shadow-lg hover:border-amber-400 transition-all">
+                    <h3 class="text-xl font-semibold text-white">Musawar Munawar</h3>
+                    <p class="text-amber-400 text-sm font-medium mb-3">Principal Interior Architect</p>
+                    <p class="text-gray-400 text-sm mb-4">
+                        Curating bespoke luxury residential spaces, commercial fit-outs, and international turnkey
+                        executions.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- AUTOMATED CONTACT & LEAD FORM SECTION -->
+    <section id="contact" class="py-24 px-6 relative">
+        <div class="max-w-5xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 glass-panel p-10 rounded-3xl border border-gold/30"
+                data-aos="fade-up">
+
+                <div>
+                    <h2 class="text-3xl font-bold mb-4">Let's Build Something <span
+                            class="gold-gradient-text">Extraordinary</span></h2>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-8">
+                        Whether you need BIM floor models for high-rise buildings in Riyadh, villa interiors in
+                        Australia, or a turnkey home project, our team is ready.
+                    </p>
+
+                    <div class="space-y-6 text-sm">
+                        <div class="flex items-center gap-4">
+                            <div class="p-3 bg-gold/10 rounded-lg text-gold"><i data-lucide="mail"></i></div>
+                            <div>
+                                <p class="text-xs text-gray-400">Direct Email</p>
+                                <p class="font-semibold">bjarchitects.pk@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="p-3 bg-gold/10 rounded-lg text-gold"><i data-lucide="phone"></i></div>
+                            <div>
+                                <p class="text-xs text-gray-400">Call / WhatsApp</p>
+                                <p class="font-semibold">+92 308 4858052</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="p-3 bg-gold/10 rounded-lg text-gold"><i data-lucide="linkedin"></i></div>
+                            <div>
+                                <p class="text-xs text-gray-400">Founder & Principal Architect</p>
+                                <a href="https://www.linkedin.com/in/akhter-ali-2a2a12246/" target="_blank"
+                                    class="font-semibold text-gold hover:underline">Akhter Ali (LinkedIn Profile)</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form connected to Email system -->
+                <form id="leadForm" action="mailto:bjarchitects.pk@gmail.com" method="post" enctype="text/plain"
+                    class="space-y-4">
+                    <div>
+                        <label class="block text-xs text-gray-400 mb-1">Your Name</label>
+                        <input type="text" required name="Name"
+                            class="w-full bg-black/60 border border-white/20 rounded-lg p-3 text-sm focus:border-gold outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs text-gray-400 mb-1">Email Address</label>
+                        <input type="email" required name="Email"
+                            class="w-full bg-black/60 border border-white/20 rounded-lg p-3 text-sm focus:border-gold outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs text-gray-400 mb-1">Project Country & Scope</label>
+                        <input type="text" placeholder="e.g. Saudi Arabia - High Rise Floor Plan" name="Scope"
+                            class="w-full bg-black/60 border border-white/20 rounded-lg p-3 text-sm focus:border-gold outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs text-gray-400 mb-1">Message / Requirements</label>
+                        <textarea rows="4" required name="Message"
+                            class="w-full bg-black/60 border border-white/20 rounded-lg p-3 text-sm focus:border-gold outline-none"></textarea>
+                    </div>
+                    <button type="submit"
+                        class="w-full py-4 rounded-lg bg-gold text-black font-bold uppercase tracking-wider text-xs hover:bg-gold-light transition shadow-lg shadow-gold/20">
+                        Send Automated Inquiry
+                    </button>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- GLOBAL ENHANCED FOOTER -->
+    <footer class="bg-black border-t border-gold/20 pt-16 pb-8 px-6 text-xs text-gray-400">
+        <div
+            class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-white/10">
+
+            <!-- Col 1: Brand & Founder Info -->
+            <div class="lg:col-span-2 space-y-4">
+                <div class="flex items-center gap-3">
+                    <img src="./Bj logo.jpg" alt="BJ Architects Logo" class="h-10 w-auto rounded border border-gold/30">
+                    <div>
+                        <span class="block text-base font-bold gold-gradient-text uppercase">BJ ARCHITECTS</span>
+                        <span class="block text-[10px] tracking-widest text-gold/80 uppercase">Design | Build |
+                            Inspire</span>
+                    </div>
+                </div>
+                <p class="text-gray-400 text-xs leading-relaxed max-w-sm">
+                    13+ years of architectural excellence delivering high-rise residential apartments, luxury villas, 3D
+                    BIM modeling, and turnkey home services globally across Saudi Arabia, UAE, UK, Australia, &
+                    Pakistan.
+                </p>
+                <div class="pt-2 border-t border-white/10">
+                    <p class="text-xs text-gray-300 font-semibold">Founder & CEO:</p>
+                    <a href="https://www.linkedin.com/in/akhter-ali-2a2a12246/" target="_blank"
+                        class="text-gold font-bold hover:underline flex items-center gap-1.5 mt-0.5">
+                        Akhter Ali <i data-lucide="external-link" class="w-3 h-3"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Col 2: Internal Services Links -->
+            <div>
+                <h4
+                    class="text-sm font-bold text-white uppercase tracking-wider mb-4 border-b border-gold/40 pb-1 w-max">
+                    Services</h4>
+                <ul class="space-y-2.5">
+                    <li><a href="/services/3d-bim-modelling" class="hover:text-gold transition">3D BIM Modelling</a>
+                    </li>
+                    <li><a href="/services/architecture-planning" class="hover:text-gold transition">Architecture
+                            Planning</a></li>
+                    <li><a href="/services/interior-design" class="hover:text-gold transition">Interior Design</a></li>
+                    <li><a href="/services/commercial-highrise" class="hover:text-gold transition">High-Rise Floor
+                            Plans</a></li>
+                    <li><a href="/services/landscape-design" class="hover:text-gold transition">Landscape Design</a>
+                    </li>
+                    <li><a href="/services/turnkey-home-services" class="hover:text-gold transition">Turnkey Home
+                            Services</a></li>
+                    <li><a href="/services/visual-graphic-design" class="hover:text-gold transition">Visual &
+                            Presentation Design</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Direct Project Categories -->
+            <div>
+                <h4
+                    class="text-sm font-bold text-white uppercase tracking-wider mb-4 border-b border-gold/40 pb-1 w-max">
+                    Projects</h4>
+                <ul class="space-y-2.5">
+                    <li><a href="/projects/commercial-buildings" class="hover:text-gold transition">Commercial
+                            Buildings</a></li>
+                    <li><a href="/projects/apartments" class="hover:text-gold transition">Apartment Complexes</a></li>
+                    <li><a href="/projects/luxury-villas" class="hover:text-gold transition">Luxury Villas & Homes</a>
+                    </li>
+                    <li><a href="/projects/international" class="hover:text-gold transition">Saudi & Global Renders</a>
+                    </li>
+                    <li><a href="/projects/proposals" class="hover:text-gold transition">2D/3D Floor Proposals</a></li>
+                    <li><a href="https://www.behance.net/bjarchitects" target="_blank"
+                            class="text-gold hover:underline">Full Behance Gallery ↗</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 4: Direct Contact & Global Reach -->
+            <div>
+                <h4
+                    class="text-sm font-bold text-white uppercase tracking-wider mb-4 border-b border-gold/40 pb-1 w-max">
+                    Direct Contact</h4>
+                <ul class="space-y-3">
+                    <li class="flex items-start gap-2">
+                        <i data-lucide="mail" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i>
+                        <a href="mailto:bjarchitects.pk@gmail.com"
+                            class="hover:text-gold transition break-all">bjarchitects.pk@gmail.com</a>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i data-lucide="phone" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i>
+                        <a href="https://wa.me/923084858052" target="_blank" class="hover:text-gold transition">+92 308
+                            4858052</a>
+                    </li>
+                    <li class="flex items-start gap-2 text-gray-400">
+                        <i data-lucide="map-pin" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i>
+                        <span>Remote & On-Site Projects Worldwide</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Sub-Footer Bottom Bar -->
+        <div class="max-w-7xl mx-auto pt-6 flex flex-col md:flex-row justify-between items-center gap-4 text-[11px]">
+            <p>© 2026 BJ Architects | Led by Akhter Ali. All Rights Reserved.</p>
+            <div class="flex space-x-6">
+                <a href="https://www.instagram.com/bjarchitects" target="_blank" class="hover:text-gold">Instagram</a>
+                <a href="https://www.facebook.com/bjarchitects" target="_blank" class="hover:text-gold">Facebook</a>
+                <a href="https://www.linkedin.com/in/akhter-ali-2a2a12246/" target="_blank"
+                    class="hover:text-gold">LinkedIn</a>
+                <a href="https://www.fiverr.com/bj_architects/buying" target="_blank" class="hover:text-gold">Fiverr</a>
+            </div>
+        </div>
+    </footer>
+    <!-- mobile menu -->
+    <!-- AOS JS and Lucide Icons Init -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+        lucide.createIcons();
+
+        // Calculator Logic
+        const typeSelect = document.getElementById('calcType');
+        const areaInput = document.getElementById('calcArea');
+        const regionSelect = document.getElementById('calcRegion');
+        const output = document.getElementById('calcOutput');
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenuDropdown = document.getElementById('mobile-menu-dropdown');
+        const iconOpen = document.getElementById('menu-icon-open');
+        const iconClose = document.getElementById('menu-icon-close');
+
+        if (mobileMenuBtn && mobileMenuDropdown) {
+            mobileMenuBtn.addEventListener('click', () => {
+                const isHidden = mobileMenuDropdown.classList.contains('hidden');
+                if (isHidden) {
+                    mobileMenuDropdown.classList.remove('hidden');
+                    if (iconOpen) iconOpen.classList.add('hidden');
+                    if (iconClose) iconClose.classList.remove('hidden');
+                } else {
+                    mobileMenuDropdown.classList.add('hidden');
+                    if (iconOpen) iconOpen.classList.remove('hidden');
+                    if (iconClose) iconClose.classList.add('hidden');
+                }
+                if (window.lucide) lucide.createIcons();
+            });
+        }
+
+        function updateCalc() {
+            const base = parseFloat(typeSelect.value) || 1.5;
+            const area = parseFloat(areaInput.value) || 1000;
+            const currency = regionSelect.value;
+
+            let rate = 1;
+            let symbol = "$";
+            if (currency === "AED") { rate = 3.67; symbol = "AED "; }
+            if (currency === "GBP") { rate = 0.78; symbol = "£"; }
+            if (currency === "PKR") { rate = 278; symbol = "PKR "; }
+
+            const total = Math.round(base * area * rate);
+            output.innerText = `${symbol}${total.toLocaleString()} ${currency}`;
+        }
+
+        [typeSelect, areaInput, regionSelect].forEach(el => el.addEventListener('input', updateCalc));
+    </script>
+    <script>
+        function open3DView(imgSrc, title) {
+            document.getElementById('modalImg').src = imgSrc;
+            document.getElementById('modalTitle').innerText = title;
+            document.getElementById('viewModal').classList.remove('hidden');
+        }
+
+        function close3DView() {
+            document.getElementById('viewModal').classList.add('hidden');
+        }
+
+        // Close modal on Escape key
+        document.addEventListener('keydown', function (e) {
+            if (e.key === "Escape") close3DView();
+        });
+    </script>
+</body>
+
+</html>

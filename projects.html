@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <!-- Google Search Console Verification Meta Tag -->
+    <meta name="google-site-verification" content="YOUR_GSC_VERIFICATION_CODE_HERE" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>projects & Projects | BJ Architects</title>
+
+    <!-- Meta & SEO Setup -->
+    <meta name="description"
+        content="Explore BJ Architects' global projects of exterior designs, high-rise commercial structures, 3D BIM renders, luxury interiors, and turnkey projects.">
+    <meta name="keywords"
+        content="BJ Architects Projects, Exterior Design, High-Rise Renders Dubai, Riyadh Architectural Projects, BIM Projects UK, Turnkey Villas Pakistan">
+    <meta name="author" content="BJ Architects">
+    <meta property="og:title" content="Featured Architectural Projects | BJ Architects">
+    <meta property="og:description"
+        content="Browse our global collection of BIM models, high-rise buildings, exterior rendering, and custom residential designs.">
+    <meta property="og:image" content="./Bj logo.jpg">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            DEFAULT: '#D4AF37',
+                            light: '#F3E5AB',
+                            dark: '#AA7C11'
+                        },
+                        darkbg: '#0A0A0B'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- AOS Animation Library CDN -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #FFF 0%, #D4AF37 50%, #AA7C11 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gold-border-glow {
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.15);
+        }
+
+        .gold-border-glow:hover {
+            border: 1px solid rgba(212, 175, 55, 0.8);
+            box-shadow: 0 0 25px rgba(212, 175, 55, 0.4);
+        }
+
+        .glass-panel {
+            background: rgba(18, 18, 20, 0.75);
+            backdrop-filter: blur(12px);
+        }
+
+        .video-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: -2;
+            object-fit: cover;
+            filter: brightness(0.6) contrast(1.1);
+            /* Brightness thodi barha di hai */
+        }
+
+        .filter-btn.active {
+            background-color: #D4AF37;
+            color: #000;
+            font-weight: 700;
+        }
+
+        /* Gallery Modal Styles */
+        .gallery-scroll::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .gallery-scroll::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.3);
+        }
+
+        .gallery-scroll::-webkit-scrollbar-thumb {
+            background: rgba(212, 175, 55, 0.4);
+            border-radius: 3px;
+        }
+
+        .gallery-scroll::-webkit-scrollbar-thumb:hover {
+            background: rgba(212, 175, 55, 0.7);
+        }
+
+        .gallery-img-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .gallery-img-card:hover {
+            border-color: rgba(212, 175, 55, 0.6);
+            box-shadow: 0 8px 32px rgba(212, 175, 55, 0.2);
+            transform: translateY(-4px);
+        }
+
+        .gallery-img-card img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .gallery-img-card:hover img {
+            transform: scale(1.08);
+        }
+
+        .gallery-img-card .img-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .gallery-img-card:hover .img-overlay {
+            opacity: 1;
+        }
+
+        .gallery-img-card .img-overlay .expand-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: rgba(212, 175, 55, 0.2);
+            border: 1px solid rgba(212, 175, 55, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            backdrop-filter: blur(8px);
+            transform: scale(0.7);
+            opacity: 0;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1) 0.1s;
+        }
+
+        .gallery-img-card:hover .img-overlay .expand-icon {
+            transform: scale(1);
+            opacity: 1;
+        }
+
+        /* Staggered fade-in for gallery images */
+        @keyframes galleryFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px) scale(0.95);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .gallery-img-card {
+            animation: galleryFadeIn 0.5s ease forwards;
+        }
+    </style>
+</head>
+
+<body class="bg-darkbg text-gray-200 font-sans antialiased selection:bg-gold selection:text-black">
+
+    <!-- Ambient Looping Background Video -->
+    <!-- Ambient Looping Background Video -->
+    <video autoplay loop muted playsinline class="video-bg">
+        <source src="./final bg video 2.mp4" type="video/mp4">
+    </video>
+    <!-- Light Overlay to make text readable but show video clearly -->
+    <div class="fixed inset-0 bg-black/50 -z-10"></div>
+
+    <!-- TOP STRIP -->
+    <div class="bg-black/90 border-b border-gold/20 text-xs py-2 px-6 z-50 relative">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-4">
+            <div class="flex items-center gap-6">
+                <a href="mailto:bjarchitects.pk@gmail.com" class="flex items-center gap-2 hover:text-gold transition">
+                    <i data-lucide="mail" class="w-3.5 h-3.5 text-gold"></i>
+                    bjarchitects.pk@gmail.com
+                </a>
+                <a href="https://wa.me/923084858052" target="_blank"
+                    class="flex items-center gap-2 hover:text-gold transition">
+                    <i data-lucide="phone" class="w-3.5 h-3.5 text-gold"></i>
+                    +92 308 4858052
+                </a>
+            </div>
+            <div class="hidden md:flex items-center gap-4 text-gray-400">
+                <span class="flex items-center gap-1"><i data-lucide="globe" class="w-3.5 h-3.5 text-gold"></i> Global
+                    Design & BIM Execution Studio</span>
+                <span>|</span>
+                <span>13+ Years Experience</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN NAVIGATION -->
+    <nav class="sticky top-0 z-40 glass-panel border-b border-white/10 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex justify-between items-center">
+
+            <!-- Logo Section -->
+            <a href="index.html" class="flex items-center gap-3 group">
+                <img src="./Bj logo.jpg" alt="BJ Architects Logo"
+                    class="h-10 sm:h-12 w-auto object-contain rounded border border-gold/40 group-hover:scale-105 transition duration-300">
+                <div>
+                    <span class="block text-base sm:text-lg font-bold tracking-wider gold-gradient-text uppercase leading-tight">BJ Architects</span>
+                    <span class="block text-[9px] sm:text-[10px] tracking-widest text-gray-400 uppercase">Design | Build | Inspire</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <div class="hidden lg:flex items-center space-x-7 xl:space-x-8 text-sm font-medium">
+                <a href="index.html" class="text-gray-300 hover:text-gold transition py-1">Home</a>
+                <a href="about.html" class="text-gray-300 hover:text-gold transition py-1">About Us</a>
+                <a href="services.html" class="text-gray-300 hover:text-gold transition py-1">Services</a>
+                <a href="projects.html" class="text-gold font-semibold transition py-1">Projects</a>
+                <a href="contact.html" class="text-gray-300 hover:text-gold transition py-1">Contact</a>
+            </div>
+
+            <!-- Header Action CTA & Mobile Toggle -->
+            <div class="flex items-center gap-3">
+                <a href="contact.html"
+                    class="hidden sm:inline-flex px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs font-bold uppercase tracking-wider text-black bg-gradient-to-r from-gold via-gold-light to-gold-dark hover:brightness-110 transition shadow-lg shadow-gold/20">
+                    Get Proposal
+                </a>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle navigation menu"
+                    class="lg:hidden flex items-center justify-center w-10 h-10 rounded-lg border border-gold/30 text-gold hover:border-gold hover:bg-gold/10 transition focus:outline-none">
+                    <svg id="menu-icon-open" class="w-6 h-6 block" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                    <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile & Tablet Menu Dropdown -->
+        <div id="mobile-menu-dropdown" class="hidden lg:hidden border-t border-white/10 bg-[#0d0d10]/95 backdrop-blur-xl px-5 py-4 transition-all duration-300 shadow-2xl">
+            <div class="flex flex-col space-y-1.5">
+                <a href="index.html" class="flex items-center justify-between px-3.5 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:text-gold hover:bg-white/5 transition">
+                    <span>Home</span>
+                    <i data-lucide="chevron-right" class="w-4 h-4 text-gold/50"></i>
+                </a>
+                <a href="about.html" class="flex items-center justify-between px-3.5 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:text-gold hover:bg-white/5 transition">
+                    <span>About Us</span>
+                    <i data-lucide="chevron-right" class="w-4 h-4 text-gold/50"></i>
+                </a>
+                <a href="services.html" class="flex items-center justify-between px-3.5 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:text-gold hover:bg-white/5 transition">
+                    <span>Services</span>
+                    <i data-lucide="chevron-right" class="w-4 h-4 text-gold/50"></i>
+                </a>
+                <a href="projects.html" class="flex items-center justify-between px-3.5 py-2.5 rounded-lg text-sm font-medium text-gold bg-gold/10 border border-gold/20 transition">
+                    <span>Projects</span>
+                    <i data-lucide="chevron-right" class="w-4 h-4 text-gold"></i>
+                </a>
+                <a href="contact.html" class="flex items-center justify-between px-3.5 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:text-gold hover:bg-white/5 transition">
+                    <span>Contact</span>
+                    <i data-lucide="chevron-right" class="w-4 h-4 text-gold/50"></i>
+                </a>
+
+                <div class="pt-3 mt-1 border-t border-white/10 flex flex-col gap-2">
+                    <a href="contact.html" class="w-full text-center py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider text-black bg-gradient-to-r from-gold via-gold-light to-gold-dark hover:brightness-110 transition shadow-lg shadow-gold/20">
+                        Get Proposal
+                    </a>
+                    <a href="https://wa.me/923084858052" target="_blank" class="w-full flex items-center justify-center gap-2 py-2 rounded-xl text-xs font-semibold text-gold border border-gold/30 hover:bg-gold/10 transition">
+                        <i data-lucide="phone" class="w-3.5 h-3.5"></i> +92 308 4858052 (WhatsApp)
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════════════════════ -->
+    <!-- DESIGNS & MODELS GALLERY SECTION -->
+    <!-- ═══════════════════════════════════════════════════════════════════ -->
+    <section class="py-20 px-6" id="designs-models">
+        <div class="max-w-7xl mx-auto">
+            <!-- Section Header -->
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span
+                    class="inline-block px-4 py-1.5 rounded-full glass-panel border border-gold/40 text-xs font-semibold tracking-widest text-gold uppercase mb-4">
+                    Browse by Category
+                </span>
+                <h2 class="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight mb-4">
+                    Designs & <span class="gold-gradient-text">Models</span>
+                </h2>
+                <div class="max-w-2xl mx-auto bg-black/60 p-4 rounded-xl border border-white/5">
+                    <p class="text-gray-300 text-base leading-relaxed">
+                        Click on any category to explore our complete collection of renders, models, and architectural
+                        visualizations.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Category Cards Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" id="category-grid">
+
+                <!-- 3D View -->
+                <div class="category-card glass-panel rounded-2xl overflow-hidden border border-gold/30 gold-border-glow group cursor-pointer"
+                    data-aos="fade-up" data-aos-delay="0"
+                    onclick="openCategoryGallery('3D View', ['./3D view/77.jpg','./3D view/78.jpg','./3D view/79.jpg','./3D view/80.jpg','./3D view/81.jpg','./3D view/82.jpg','./3D view/83.jpg','./3D view/84.jpg','./3D view/85.jpg','./3D view/86.jpg','./3D view/87.jpg'])">
+                    <div class="relative h-52 overflow-hidden bg-black/50">
+                        <img src="./3D view/77.jpg" alt="3D View Renders"
+                            class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+                            loading="lazy">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-60 transition duration-500">
+                        </div>
+                        <span
+                            class="absolute top-4 right-4 bg-black/70 border border-gold/50 text-gold text-[10px] uppercase tracking-wider px-3 py-1 rounded-full backdrop-blur-sm">
+                            11 Images
+                        </span>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="text-lg font-bold text-white group-hover:text-gold transition">3D View</h3>
+                            <p class="text-xs text-gray-300 mt-1">Visualize your dream space before its built
+                                High-definition 3D renders and hyper realistic architectural visualizations.</p>
+                        </div>
+                    </div>
+                    <div class="p-4 flex items-center justify-between">
+                        <span class="text-xs text-gold/70 font-medium uppercase tracking-wider">Click to Explore</span>
+                        <i data-lucide="arrow-right"
+                            class="w-4 h-4 text-gold group-hover:translate-x-1 transition duration-300"></i>
+                    </div>
+                </div>
+
+                <!-- Apartment Building -->
+                <div class="category-card glass-panel rounded-2xl overflow-hidden border border-gold/30 gold-border-glow group cursor-pointer"
+                    data-aos="fade-up" data-aos-delay="50"
+                    onclick="openCategoryGallery('Apartment Building', ['./Appartment building/113.jpg','./Appartment building/117.jpg','./Appartment building/118.jpg'])">
+                    <div class="relative h-52 overflow-hidden bg-black/50">
+                        <img src="./Appartment building/113.jpg" alt="Apartment Building Designs"
+                            class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+                            loading="lazy">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-60 transition duration-500">
+                        </div>
+                        <span
+                            class="absolute top-4 right-4 bg-black/70 border border-gold/50 text-gold text-[10px] uppercase tracking-wider px-3 py-1 rounded-full backdrop-blur-sm">
+                            3 Images
+                        </span>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="text-lg font-bold text-white group-hover:text-gold transition">Apartment
+                                Building</h3>
+                            <p class="text-xs text-gray-300 mt-1">Designed for modern vertical living High rise
+                                apartment
+                                complexes that blend luxury, maximum space efficiency, and style.</p>
+                        </div>
+                    </div>
+                    <div class="p-4 flex items-center justify-between">
+                        <span class="text-xs text-gold/70 font-medium uppercase tracking-wider">Click to Explore</span>
+                        <i data-lucide="arrow-right"
+                            class="w-4 h-4 text-gold group-hover:translate-x-1 transition duration-300"></i>
+                    </div>
+                </div>
+
+                <!-- Commercial -->
+                <div class="category-card glass-panel rounded-2xl overflow-hidden border border-gold/30 gold-border-glow group cursor-pointer"
+                    data-aos="fade-up" data-aos-delay="100"
+                    onclick="openCategoryGallery('Commercial', ['./Commercial/62.jpg','./Commercial/63.jpg','./Commercial/64.jpg','./Commercial/65.jpg','./Commercial/66.jpg','./Commercial/67.jpg','./Commercial/68.jpg','./Commercial/69.jpg','./Commercial/113.jpg','./Commercial/117.jpg'])">
+                    <div class="relative h-52 overflow-hidden bg-black/50">
+                        <img src="./Commercial/62.jpg" alt="Commercial Building Designs"
+                            class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+                            loading="lazy">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-60 transition duration-500">
+                        </div>
+                        <span
+                            class="absolute top-4 right-4 bg-black/70 border border-gold/50 text-gold text-[10px] uppercase tracking-wider px-3 py-1 rounded-full backdrop-blur-sm">
+                            10 Images
+                        </span>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="text-lg font-bold text-white group-hover:text-gold transition">Commercial</h3>
+                            <p class="text-xs text-gray-300 mt-1">Give your brand an iconic presence Smart, customer
+                                attracting commercial centers and retail spaces designed to boost business.</p>
+                        </div>
+                    </div>
+                    <div class="p-4 flex items-center justify-between">
+                        <span class="text-xs text-gold/70 font-medium uppercase tracking-wider">Click to Explore</span>
+                        <i data-lucide="arrow-right"
+                            class="w-4 h-4 text-gold group-hover:translate-x-1 transition duration-300"></i>
+                    </div>
+                </div>
+
+                <!-- Exterior View -->
+                <div class="category-card glass-panel rounded-2xl overflow-hidden border border-gold/30 gold-border-glow group cursor-pointer"
+                    data-aos="fade-up" data-aos-delay="150"
+                    onclick="openCategoryGallery('Exterior View', ['./Exterior view/116.jpg','./Exterior view/63.jpg','./Exterior view/64.jpg','./Exterior view/65.jpg','./Exterior view/66.jpg','./Exterior view/109.jpg','./Exterior view/110.jpg','./Exterior view/111.jpg','./Exterior view/113.jpg','./Exterior view/114.jpg','./Exterior view/62.jpg','./Exterior view/117.jpg'])">
+                    <div class="relative h-52 overflow-hidden bg-black/50">
+                        <img src="./Exterior view/116.jpg" alt="Exterior View Designs"
+                            class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+                            loading="lazy">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-60 transition duration-500">
+                        </div>
+                        <span
+                            class="absolute top-4 right-4 bg-black/70 border border-gold/50 text-gold text-[10px] uppercase tracking-wider px-3 py-1 rounded-full backdrop-blur-sm">
+                            12 Images
+                        </span>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="text-lg font-bold text-white group-hover:text-gold transition">Exterior View
+                            </h3>
+                            <p class="text-xs text-gray-300 mt-1">Captivating curb appeal from every angle Grand facade
+                                elevations and architectural exteriors designed to make a lasting impression</p>
+                        </div>
+                    </div>
+                    <div class="p-4 flex items-center justify-between">
+                        <span class="text-xs text-gold/70 font-medium uppercase tracking-wider">Click to Explore</span>
+                        <i data-lucide="arrow-right"
+                            class="w-4 h-4 text-gold group-hover:translate-x-1 transition duration-300"></i>
+                    </div>
+                </div>
+
+                <!-- Farmhouse -->
+                <div class="category-card glass-panel rounded-2xl overflow-hidden border border-gold/30 gold-border-glow group cursor-pointer"
+                    data-aos="fade-up" data-aos-delay="200"
+                    onclick="openCategoryGallery('Farmhouse', ['./Farmhouse/71.jpg','./Farmhouse/76.jpg','./Farmhouse/92.jpg','./Farmhouse/93.jpg','./Farmhouse/108.jpg','./Farmhouse/121.jpg','./Farmhouse/122.jpg','./Farmhouse/123.jpg','./Farmhouse/125.jpg'])">
+                    <div class="relative h-52 overflow-hidden bg-black/50">
+                        <img src="./Farmhouse/71.jpg" alt="Farmhouse Designs"
+                            class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+                            loading="lazy">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-60 transition duration-500">
+                        </div>
+                        <span
+                            class="absolute top-4 right-4 bg-black/70 border border-gold/50 text-gold text-[10px] uppercase tracking-wider px-3 py-1 rounded-full backdrop-blur-sm">
+                            9 Images
+                        </span>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="text-lg font-bold text-white group-hover:text-gold transition">Farmhouse</h3>
+                            <p class="text-xs text-gray-300 mt-1">A serene escape wrapped in luxury Premium farmhouse
+                                and country estate designs built for ultimate comfort and leisure.</p>
+                        </div>
+                    </div>
+                    <div class="p-4 flex items-center justify-between">
+                        <span class="text-xs text-gold/70 font-medium uppercase tracking-wider">Click to Explore</span>
+                        <i data-lucide="arrow-right"
+                            class="w-4 h-4 text-gold group-hover:translate-x-1 transition duration-300"></i>
+                    </div>
+                </div>
+
+                <!-- Landscape -->
+                <div class="category-card glass-panel rounded-2xl overflow-hidden border border-gold/30 gold-border-glow group cursor-pointer"
+                    data-aos="fade-up" data-aos-delay="250"
+                    onclick="openCategoryGallery('Landscape', ['./landscap/94.jpg','./landscap/95.jpg','./landscap/96.jpg','./landscap/97.jpg','./landscap/98.jpg','./landscap/99.jpg'])">
+                    <div class="relative h-52 overflow-hidden bg-black/50">
+                        <img src="./landscap/94.jpg" alt="Landscape Designs"
+                            class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+                            loading="lazy">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-60 transition duration-500">
+                        </div>
+                        <span
+                            class="absolute top-4 right-4 bg-black/70 border border-gold/50 text-gold text-[10px] uppercase tracking-wider px-3 py-1 rounded-full backdrop-blur-sm">
+                            6 Images
+                        </span>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="text-lg font-bold text-white group-hover:text-gold transition">Landscape</h3>
+                            <p class="text-xs text-gray-300 mt-1">Bringing nature and architecture into harmony
+                                Innovative landscape planning that turns outdoor spaces into stunning natural retreats.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-4 flex items-center justify-between">
+                        <span class="text-xs text-gold/70 font-medium uppercase tracking-wider">Click to Explore</span>
+                        <i data-lucide="arrow-right"
+                            class="w-4 h-4 text-gold group-hover:translate-x-1 transition duration-300"></i>
+                    </div>
+                </div>
+
+                <!-- Office Interior -->
+                <div class="category-card glass-panel rounded-2xl overflow-hidden border border-gold/30 gold-border-glow group cursor-pointer"
+                    data-aos="fade-up" data-aos-delay="300"
+                    onclick="openCategoryGallery('Office Interior', ['./Office interior/73.jpg','./Office interior/74.jpg','./Office interior/75.jpg','./Office interior/88.jpg','./Office interior/89.jpg','./Office interior/90.jpg','./Office interior/100.jpg','./Office interior/101.jpg','./Office interior/102.jpg','./Office interior/103.jpg','./Office interior/104.jpg','./Office interior/105.jpg','./Office interior/106.jpg'])">
+                    <div class="relative h-52 overflow-hidden bg-black/50">
+                        <img src="./Office interior/73.jpg" alt="Office Interior Designs"
+                            class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+                            loading="lazy">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-60 transition duration-500">
+                        </div>
+                        <span
+                            class="absolute top-4 right-4 bg-black/70 border border-gold/50 text-gold text-[10px] uppercase tracking-wider px-3 py-1 rounded-full backdrop-blur-sm">
+                            13 Images
+                        </span>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="text-lg font-bold text-white group-hover:text-gold transition">Office Interior
+                            </h3>
+                            <p class="text-xs text-gray-300 mt-1">Workspaces engineered for productivity Sleek, modern,
+                                and ergonomic corporate interior designs tailored for performance.</p>
+                        </div>
+                    </div>
+                    <div class="p-4 flex items-center justify-between">
+                        <span class="text-xs text-gold/70 font-medium uppercase tracking-wider">Click to Explore</span>
+                        <i data-lucide="arrow-right"
+                            class="w-4 h-4 text-gold group-hover:translate-x-1 transition duration-300"></i>
+                    </div>
+                </div>
+
+                <!-- Residence -->
+                <div class="category-card glass-panel rounded-2xl overflow-hidden border border-gold/30 gold-border-glow group cursor-pointer"
+                    data-aos="fade-up" data-aos-delay="350"
+                    onclick="openCategoryGallery('Residence', ['./Residence/109.jpg','./Residence/110.jpg','./Residence/111.jpg','./Residence/114.jpg','./Residence/116.jpg','./Residence/119.jpg','./Residence/124.jpg','./Residence/127.jpg','./Residence/128.jpg'])">
+                    <div class="relative h-52 overflow-hidden bg-black/50">
+                        <img src="./Residence/109.jpg" alt="Residence Designs"
+                            class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+                            loading="lazy">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-60 transition duration-500">
+                        </div>
+                        <span
+                            class="absolute top-4 right-4 bg-black/70 border border-gold/50 text-gold text-[10px] uppercase tracking-wider px-3 py-1 rounded-full backdrop-blur-sm">
+                            9 Images
+                        </span>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="text-lg font-bold text-white group-hover:text-gold transition">Residence</h3>
+                            <p class="text-xs text-gray-300 mt-1">Crafting homes as unique as your lifestyle Bespoke
+                                residential villas and custom house architecture built to inspire</p>
+                        </div>
+                    </div>
+                    <div class="p-4 flex items-center justify-between">
+                        <span class="text-xs text-gold/70 font-medium uppercase tracking-wider">Click to Explore</span>
+                        <i data-lucide="arrow-right"
+                            class="w-4 h-4 text-gold group-hover:translate-x-1 transition duration-300"></i>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════ -->
+    <!-- CATEGORY GALLERY MODAL (Lightbox) -->
+    <!-- ═══════════════════════════════════════════════════════════════════ -->
+    <div id="gallery-modal"
+        class="fixed inset-0 z-[100] hidden opacity-0 transition-opacity duration-500 pointer-events-none">
+        <!-- Backdrop -->
+        <div class="absolute inset-0 bg-black/95 backdrop-blur-xl" onclick="closeCategoryGallery()"></div>
+
+        <!-- Modal Content -->
+        <div class="relative z-10 w-full h-full flex flex-col overflow-hidden">
+            <!-- Modal Header -->
+            <div
+                class="flex items-center justify-between px-6 py-4 border-b border-gold/20 bg-black/80 backdrop-blur-md shrink-0">
+                <div class="flex items-center gap-3">
+                    <div class="w-1 h-8 bg-gradient-to-b from-gold to-gold-dark rounded-full"></div>
+                    <div>
+                        <h3 id="gallery-modal-title" class="text-xl font-bold text-white uppercase tracking-wider"></h3>
+                        <p id="gallery-modal-count" class="text-xs text-gold/70 mt-0.5"></p>
+                    </div>
+                </div>
+                <button onclick="closeCategoryGallery()"
+                    class="w-10 h-10 rounded-full border border-gold/40 glass-panel flex items-center justify-center hover:border-gold hover:bg-gold/10 transition group">
+                    <i data-lucide="x" class="w-5 h-5 text-gray-400 group-hover:text-gold transition"></i>
+                </button>
+            </div>
+
+            <!-- Gallery Grid (Scrollable) -->
+            <div class="flex-1 overflow-y-auto px-6 py-8 gallery-scroll">
+                <div id="gallery-images-grid"
+                    class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+                    <!-- Images injected by JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════════ -->
+    <!-- FULLSCREEN IMAGE VIEWER -->
+    <!-- ═══════════════════════════════════════════════════════════════════ -->
+    <div id="fullscreen-viewer"
+        class="fixed inset-0 z-[200] hidden opacity-0 transition-opacity duration-400 pointer-events-none">
+        <div class="absolute inset-0 bg-black/98 backdrop-blur-2xl" onclick="closeFullscreenViewer()"></div>
+
+        <!-- Close Button -->
+        <button onclick="closeFullscreenViewer()"
+            class="absolute top-6 right-6 z-20 w-12 h-12 rounded-full border border-gold/40 glass-panel flex items-center justify-center hover:border-gold hover:bg-gold/10 transition group">
+            <i data-lucide="x" class="w-6 h-6 text-gray-400 group-hover:text-gold transition"></i>
+        </button>
+
+        <!-- Image Counter -->
+        <div class="absolute top-6 left-6 z-20">
+            <span id="viewer-counter"
+                class="text-sm text-gold/80 font-medium bg-black/60 px-4 py-2 rounded-full border border-gold/30 backdrop-blur-sm"></span>
+        </div>
+
+        <!-- Prev/Next Arrows -->
+        <button onclick="viewerNavigate(-1)"
+            class="absolute left-4 top-1/2 -translate-y-1/2 z-20 w-12 h-12 rounded-full border border-gold/40 glass-panel flex items-center justify-center hover:border-gold hover:bg-gold/10 transition group">
+            <i data-lucide="chevron-left" class="w-6 h-6 text-gray-400 group-hover:text-gold transition"></i>
+        </button>
+        <button onclick="viewerNavigate(1)"
+            class="absolute right-4 top-1/2 -translate-y-1/2 z-20 w-12 h-12 rounded-full border border-gold/40 glass-panel flex items-center justify-center hover:border-gold hover:bg-gold/10 transition group">
+            <i data-lucide="chevron-right" class="w-6 h-6 text-gray-400 group-hover:text-gold transition"></i>
+        </button>
+
+        <!-- Fullscreen Image -->
+        <div class="relative z-10 w-full h-full flex items-center justify-center p-16">
+            <img id="fullscreen-image" src="" alt="Fullscreen view"
+                class="max-w-full max-h-full object-contain rounded-lg shadow-2xl shadow-black/50 transition-transform duration-300">
+        </div>
+    </div>
+
+    <!--previous projects-->
+
+    <section class="py-20 px-6" id="designs-models">
+        <div class="max-w-7xl mx-auto">
+            <!-- Section Header -->
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span
+                    class="inline-block px-4 py-1.5 rounded-full glass-panel border border-gold/40 text-xs font-semibold tracking-widest text-gold uppercase mb-4">
+                    Browse by Category
+                </span>
+                <h2 class="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight mb-4">
+                    Our Previous <span class="gold-gradient-text">Projects</span>
+                </h2>
+                <div class="max-w-2xl mx-auto bg-black/60 p-4 rounded-xl border border-white/5">
+                    <p class="text-gray-300 text-base leading-relaxed">
+                        Click on our projects below to explore our complete collection of
+                        renders, models, and architectural Experience.</p>
+                </div><br>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                    <!-- Project 01 -->
+                    <div class="category-card glass-panel rounded-2xl overflow-hidden border border-gold/30 gold-border-glow group cursor-pointer"
+                        data-aos="fade-up" data-aos-delay="0"
+                        onclick="openCategoryGallery('Project 01', ['./previous projects/project01/01.png.png', './previous projects/project01/02.png.png', './previous projects/project01/03.png.png', './previous projects/project01/04.png.png', './previous projects/project01/05.png.png', './previous projects/project01/06.png.png', './previous projects/project01/07.png.png', './previous projects/project01/08.png.png', './previous projects/project01/09.png.png', './previous projects/project01/010.png.png'])">
+                        <div class="relative h-52 overflow-hidden bg-black/50">
+                            <img src="./previous projects/project01/00.png.png" alt="Qadir Ali Hospital"
+                                class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+                                loading="lazy">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-60 transition duration-500">
+                            </div>
+                            <span
+                                class="absolute top-4 right-4 bg-black/70 border border-gold/50 text-gold text-[10px] uppercase tracking-wider px-3 py-1 rounded-full backdrop-blur-sm">
+                                10 Images
+                            </span>
+                            <div class="absolute bottom-4 left-4 right-4">
+                                <h3 class="text-lg font-bold text-white group-hover:text-gold transition">Qadir Ali
+                                    Hospital
+                                </h3>
+                                <p class="text-xs text-gray-300 mt-1"> </p>
+                            </div>
+                        </div>
+                        <div class="p-4 flex items-center justify-between">
+                            <span class="text-xs text-gold/70 font-medium uppercase tracking-wider">Click to
+                                Explore</span>
+                            <i data-lucide="arrow-right"
+                                class="w-4 h-4 text-gold group-hover:translate-x-1 transition duration-300"></i>
+                        </div>
+                    </div>
+
+                    <!-- Project 02 -->
+                    <div class="category-card glass-panel rounded-2xl overflow-hidden border border-gold/30 gold-border-glow group cursor-pointer"
+                        data-aos="fade-up" data-aos-delay="50"
+                        onclick="openCategoryGallery('Project 02', ['./previous projects/project02/011.png.png', './previous projects/project02/012.png.png', './previous projects/project02/013.png.png', './previous projects/project02/014.png.png', './previous projects/project02/015.png.png', './previous projects/project02/016.png.png', './previous projects/project02/017.png.png', './previous projects/project02/018.png.png', './previous projects/project02/019.png.png', './previous projects/project02/020.png.png', './previous projects/project02/021.png.png', './previous projects/project02/022.png.png', './previous projects/project02/023.png.png', './previous projects/project02/024.png.png'])">
+                        <div class="relative h-52 overflow-hidden bg-black/50">
+                            <img src="./previous projects/project02/000.png.png" alt="Howson House"
+                                class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+                                loading="lazy">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-60 transition duration-500">
+                            </div>
+                            <span
+                                class="absolute top-4 right-4 bg-black/70 border border-gold/50 text-gold text-[10px] uppercase tracking-wider px-3 py-1 rounded-full backdrop-blur-sm">
+                                14 Images
+                            </span>
+                            <div class="absolute bottom-4 left-4 right-4">
+                                <h3 class="text-lg font-bold text-white group-hover:text-gold transition">Howson House
+                                </h3>
+                                <!-- <p class="text-xs text-gray-300 mt-1">Discover the unique details of this amazing
+                                    residence.</p> -->
+                            </div>
+                        </div>
+                        <div class="p-4 flex items-center justify-between">
+                            <span class="text-xs text-gold/70 font-medium uppercase tracking-wider">Click to
+                                Explore</span>
+                            <i data-lucide="arrow-right"
+                                class="w-4 h-4 text-gold group-hover:translate-x-1 transition duration-300"></i>
+                        </div>
+                    </div>
+
+                    <!-- Project 03 -->
+                    <div class="category-card glass-panel rounded-2xl overflow-hidden border border-gold/30 gold-border-glow group cursor-pointer"
+                        data-aos="fade-up" data-aos-delay="100"
+                        onclick="openCategoryGallery('Project 03', ['./previous projects/project03/025.png.png', './previous projects/project03/026.png.png', './previous projects/project03/027.png.png', './previous projects/project03/028.png.png', './previous projects/project03/029.png.png', './previous projects/project03/030.png.png', './previous projects/project03/031.png.png', './previous projects/project03/032.png.png', './previous projects/project03/033.png.png', './previous projects/project03/034.png.png', './previous projects/project03/035.png.png', './previous projects/project03/036.png.png', './previous projects/project03/037.png.png', './previous projects/project03/038.png.png', './previous projects/project03/039.png.png', './previous projects/project03/040.png.png', './previous projects/project03/041.png.png', './previous projects/project03/042.png.png', './previous projects/project03/043.png.png', './previous projects/project03/044.png.png', './previous projects/project03/045.png.png', './previous projects/project03/046.png.png', './previous projects/project03/047.png.png', './previous projects/project03/048.png.png', './previous projects/project03/049.png.png', './previous projects/project03/050.png.png', './previous projects/project03/051.png.png', './previous projects/project03/052.png.png', './previous projects/project03/053.png.png'])">
+                        <div class="relative h-52 overflow-hidden bg-black/50">
+                            <img src="./previous projects/project03/0000.png.png" alt="9M Housing Avenu"
+                                class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+                                loading="lazy">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-60 transition duration-500">
+                            </div>
+                            <span
+                                class="absolute top-4 right-4 bg-black/70 border border-gold/50 text-gold text-[10px] uppercase tracking-wider px-3 py-1 rounded-full backdrop-blur-sm">
+                                29 Images
+                            </span>
+                            <div class="absolute bottom-4 left-4 right-4">
+                                <h3 class="text-lg font-bold text-white group-hover:text-gold transition">9M Housing
+                                    Avenue
+                                </h3>
+                                <!-- <p class="text-xs text-gray-300 mt-1">A comprehensive look into our beautiful -->
+                                <!-- architectural design.</p> -->
+                            </div>
+                        </div>
+                        <div class="p-4 flex items-center justify-between">
+                            <span class="text-xs text-gold/70 font-medium uppercase tracking-wider">Click to
+                                Explore</span>
+                            <i data-lucide="arrow-right"
+                                class="w-4 h-4 text-gold group-hover:translate-x-1 transition duration-300"></i>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CONTACT CARDS + FORM SECTION -->
+    <section class="py-8 px-6">
+        <h2 class="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight mb-4 text-center">
+            Let's <span class="gold-gradient-text">Meet & Discuss</span>
+        </h2>
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10">
+
+            <!-- INQUIRY FORM -->
+            <div class="lg:col-span-12 max-w-3xl mx-auto w-full" data-aos="fade-up">
+                <div class="glass-panel p-8 sm:p-10 rounded-3xl border border-gold/40 gold-border-glow">
+                    <h2 class="text-2xl font-bold uppercase tracking-wider text-white mb-2">Request Project Proposal
+                    </h2>
+                    <p class="text-xs text-gray-400 mb-6">Fill out the details below and our lead team will respond
+                        within 24 hours.</p>
+
+                    <form action="mailto:bjarchitects.pk@gmail.com" method="post" enctype="text/plain"
+                        class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-300 uppercase mb-1">Your Full
+                                    Name</label>
+                                <input type="text" name="Name" required placeholder="e.g. John Doe"
+                                    class="w-full px-4 py-3 rounded-xl bg-black/70 border border-white/20 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-gold">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-300 uppercase mb-1">Email
+                                    Address</label>
+                                <input type="email" name="Email" required placeholder="e.g. john@company.com"
+                                    class="w-full px-4 py-3 rounded-xl bg-black/70 border border-white/20 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-gold">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-300 uppercase mb-1">Phone /
+                                    WhatsApp</label>
+                                <input type="tel" name="Phone" required placeholder="+1 234 567 890"
+                                    class="w-full px-4 py-3 rounded-xl bg-black/70 border border-white/20 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-gold">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-300 uppercase mb-1">Project Location
+                                    / Country</label>
+                                <input type="text" name="Location" placeholder="e.g. Riyadh, Saudi Arabia"
+                                    class="w-full px-4 py-3 rounded-xl bg-black/70 border border-white/20 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-gold">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-300 uppercase mb-1">Primary Required
+                                Service</label>
+                            <select name="Service"
+                                class="w-full px-4 py-3 rounded-xl bg-black/70 border border-white/20 text-sm text-gray-300 focus:outline-none focus:border-gold">
+                                <option value="3D BIM Modelling">3D BIM Modelling & Parametric Design</option>
+                                <option value="Architecture & High-Rise">Architecture & High-Rise Apartment Planning
+                                </option>
+                                <option value="Exterior Design">Exterior Design & Renders</option>
+                                <option value="Interior Design">Luxury Interior Spatial Design</option>
+                                <option value="Turnkey Execution">Turnkey Home Construction Services</option>
+                                <option value="Landscape Architecture">Landscape & Outdoor Planning</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-300 uppercase mb-1">Project Details &
+                                Requirements</label>
+                            <textarea name="Message" rows="4" required
+                                placeholder="Describe plot area, number of floors, timeline, or special guidelines..."
+                                class="w-full px-4 py-3 rounded-xl bg-black/70 border border-white/20 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-gold"></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="w-full py-4 rounded-xl text-xs font-bold uppercase tracking-widest text-black bg-gradient-to-r from-gold via-gold-light to-gold-dark hover:brightness-110 transition shadow-lg shadow-gold/20 flex items-center justify-center gap-2">
+                            <span>Submit Proposal Request</span>
+                            <i data-lucide="send" class="w-4 h-4"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+
+
+    <!-- UNIFIED / STANDARDIZED FOOTER (SAME AS INDEX, ABOUT & SERVICES) -->
+    <footer class="bg-black border-t border-gold/20 pt-16 pb-8 px-6 text-xs text-gray-400">
+        <div
+            class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-white/10">
+
+            <div class="lg:col-span-2 space-y-4">
+                <div class="flex items-center gap-3">
+                    <img src="./Bj logo.jpg" alt="BJ Architects Logo" class="h-10 w-auto rounded border border-gold/30">
+                    <div>
+                        <span class="block text-base font-bold gold-gradient-text uppercase">BJ ARCHITECTS</span>
+                        <span class="block text-[10px] tracking-widest text-gold/80 uppercase">Design | Build |
+                            Inspire</span>
+                    </div>
+                </div>
+                <p class="text-gray-400 text-xs leading-relaxed max-w-sm">
+                    13+ years of global architectural design, 3D BIM modelling, commercial high-rise floor plans, and
+                    turnkey luxury services.
+                </p>
+                <div class="pt-2 border-t border-white/10">
+                    <p class="text-xs text-gray-300 font-semibold">Founder & CEO:</p>
+                    <a href="https://www.linkedin.com/in/akhter-ali-2a2a12246/" target="_blank"
+                        class="text-gold font-bold hover:underline flex items-center gap-1.5 mt-0.5">
+                        Akhter Ali <i data-lucide="external-link" class="w-3 h-3"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h4
+                    class="text-sm font-bold text-white uppercase tracking-wider mb-4 border-b border-gold/40 pb-1 w-max">
+                    Services</h4>
+                <ul class="space-y-2.5">
+                    <li><a href="services.html#3d-bim-modelling" class="hover:text-gold transition">3D BIM Modelling</a>
+                    </li>
+                    <li><a href="services.html#architecture-planning" class="hover:text-gold transition">Architecture
+                            Planning</a></li>
+                    <li><a href="services.html#interior-design" class="hover:text-gold transition">Interior Spatial
+                            Design</a></li>
+                    <li><a href="services.html#architecture-planning" class="hover:text-gold transition">High-Rise &
+                            Apartments</a></li>
+                    <li><a href="services.html#landscape-design" class="hover:text-gold transition">Landscape
+                            Architecture</a></li>
+                    <li><a href="services.html#turnkey-home-services" class="hover:text-gold transition">Turnkey Home
+                            Execution</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4
+                    class="text-sm font-bold text-white uppercase tracking-wider mb-4 border-b border-gold/40 pb-1 w-max">
+                    Projects & projects</h4>
+                <ul class="space-y-2.5">
+                    <li><a href="https://www.behance.net/bjarchitects" target="_blank"
+                            class="hover:text-gold transition">Commercial Buildings</a></li>
+                    <li><a href="https://www.behance.net/bjarchitects" target="_blank"
+                            class="hover:text-gold transition">High-Rise Apartments</a></li>
+                    <li><a href="https://www.behance.net/bjarchitects" target="_blank"
+                            class="hover:text-gold transition">Saudi & Dubai Luxury Renders</a></li>
+                    <li><a href="https://www.behance.net/bjarchitects" target="_blank"
+                            class="hover:text-gold transition">Proposal Floor Plans</a></li>
+                    <li><a href="https://www.behance.net/bjarchitects" target="_blank"
+                            class="text-gold font-semibold hover:underline">Full Behance Showcase ↗</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4
+                    class="text-sm font-bold text-white uppercase tracking-wider mb-4 border-b border-gold/40 pb-1 w-max">
+                    Direct Contact</h4>
+                <ul class="space-y-3">
+                    <li class="flex items-start gap-2">
+                        <i data-lucide="mail" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i>
+                        <a href="mailto:bjarchitects.pk@gmail.com"
+                            class="hover:text-gold transition break-all">bjarchitects.pk@gmail.com</a>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i data-lucide="phone" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i>
+                        <a href="https://wa.me/923084858052" target="_blank" class="hover:text-gold transition">+92 308
+                            4858052</a>
+                    </li>
+                    <li class="flex items-start gap-2 text-gray-400">
+                        <i data-lucide="globe" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i>
+                        <span>Remote Project Delivery Worldwide</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="max-w-7xl mx-auto pt-6 flex flex-col md:flex-row justify-between items-center gap-4 text-[11px]">
+            <p>© 2026 BJ Architects | Led by Akhter Ali. All Rights Reserved.</p>
+            <div class="flex space-x-6">
+                <a href="https://www.instagram.com/bjarchitects" target="_blank" class="hover:text-gold">Instagram</a>
+                <a href="https://www.facebook.com/bjarchitects" target="_blank" class="hover:text-gold">Facebook</a>
+                <a href="https://www.linkedin.com/in/akhter-ali-2a2a12246/" target="_blank"
+                    class="hover:text-gold">LinkedIn</a>
+                <a href="https://www.fiverr.com/bj_architects/buying" target="_blank" class="hover:text-gold">Fiverr</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenuDropdown = document.getElementById('mobile-menu-dropdown');
+        const iconOpen = document.getElementById('menu-icon-open');
+        const iconClose = document.getElementById('menu-icon-close');
+
+        if (mobileMenuBtn && mobileMenuDropdown) {
+            mobileMenuBtn.addEventListener('click', () => {
+                const isHidden = mobileMenuDropdown.classList.contains('hidden');
+                if (isHidden) {
+                    mobileMenuDropdown.classList.remove('hidden');
+                    if (iconOpen) iconOpen.classList.add('hidden');
+                    if (iconClose) iconClose.classList.remove('hidden');
+                } else {
+                    mobileMenuDropdown.classList.add('hidden');
+                    if (iconOpen) iconOpen.classList.remove('hidden');
+                    if (iconClose) iconClose.classList.add('hidden');
+                }
+                if (window.lucide) lucide.createIcons();
+            });
+        }
+
+        // Project Filter Functionality
+        function filterProjects(category, event) {
+            const cards = document.querySelectorAll('.project-card');
+            const btns = document.querySelectorAll('.filter-btn');
+
+            btns.forEach(btn => btn.classList.remove('active', 'bg-gold', 'text-black'));
+
+            if (event && event.target) {
+                event.target.classList.add('active');
+            }
+
+            cards.forEach(card => {
+                if (category === 'all' || card.classList.contains(category)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // ═══════════════════════════════════════════
+        // DESIGNS & MODELS GALLERY FUNCTIONALITY
+        // ═══════════════════════════════════════════
+        let currentGalleryImages = [];
+        let currentViewerIndex = 0;
+
+        function openCategoryGallery(title, images) {
+            currentGalleryImages = images;
+            const modal = document.getElementById('gallery-modal');
+            const titleEl = document.getElementById('gallery-modal-title');
+            const countEl = document.getElementById('gallery-modal-count');
+            const grid = document.getElementById('gallery-images-grid');
+
+            titleEl.textContent = title;
+            countEl.textContent = images.length + ' Renders & Visualizations';
+
+            // Build gallery grid
+            grid.innerHTML = '';
+            images.forEach((src, index) => {
+                const card = document.createElement('div');
+                card.className = 'gallery-img-card';
+                card.style.animationDelay = (index * 0.08) + 's';
+                card.onclick = function () { openFullscreenViewer(index); };
+                card.innerHTML = `
+                    <img src="${src}" alt="${title} - Image ${index + 1}" loading="lazy">
+                    <div class="img-overlay">
+                        <div class="expand-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <polyline points="9 21 3 21 3 15"></polyline>
+                                <line x1="21" y1="3" x2="14" y2="10"></line>
+                                <line x1="3" y1="21" x2="10" y2="14"></line>
+                            </svg>
+                        </div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+
+            // Show modal
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+            requestAnimationFrame(() => {
+                modal.classList.remove('opacity-0', 'pointer-events-none');
+                modal.classList.add('opacity-100', 'pointer-events-auto');
+            });
+
+            // Re-init lucide icons for modal
+            lucide.createIcons();
+        }
+
+        function closeCategoryGallery() {
+            const modal = document.getElementById('gallery-modal');
+            modal.classList.remove('opacity-100', 'pointer-events-auto');
+            modal.classList.add('opacity-0', 'pointer-events-none');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                document.body.style.overflow = '';
+            }, 500);
+        }
+
+        function openFullscreenViewer(index) {
+            currentViewerIndex = index;
+            const viewer = document.getElementById('fullscreen-viewer');
+            const img = document.getElementById('fullscreen-image');
+            const counter = document.getElementById('viewer-counter');
+
+            img.src = currentGalleryImages[index];
+            counter.textContent = (index + 1) + ' / ' + currentGalleryImages.length;
+
+            viewer.classList.remove('hidden');
+            requestAnimationFrame(() => {
+                viewer.classList.remove('opacity-0', 'pointer-events-none');
+                viewer.classList.add('opacity-100', 'pointer-events-auto');
+            });
+
+            lucide.createIcons();
+        }
+
+        function closeFullscreenViewer() {
+            const viewer = document.getElementById('fullscreen-viewer');
+            viewer.classList.remove('opacity-100', 'pointer-events-auto');
+            viewer.classList.add('opacity-0', 'pointer-events-none');
+            setTimeout(() => {
+                viewer.classList.add('hidden');
+            }, 400);
+        }
+
+        function viewerNavigate(direction) {
+            currentViewerIndex += direction;
+            if (currentViewerIndex < 0) currentViewerIndex = currentGalleryImages.length - 1;
+            if (currentViewerIndex >= currentGalleryImages.length) currentViewerIndex = 0;
+
+            const img = document.getElementById('fullscreen-image');
+            const counter = document.getElementById('viewer-counter');
+
+            img.style.transform = 'scale(0.9)';
+            img.style.opacity = '0.5';
+            setTimeout(() => {
+                img.src = currentGalleryImages[currentViewerIndex];
+                img.style.transform = 'scale(1)';
+                img.style.opacity = '1';
+                counter.textContent = (currentViewerIndex + 1) + ' / ' + currentGalleryImages.length;
+            }, 200);
+        }
+
+        // Keyboard navigation
+        document.addEventListener('keydown', function (e) {
+            const viewer = document.getElementById('fullscreen-viewer');
+            const modal = document.getElementById('gallery-modal');
+
+            if (!viewer.classList.contains('hidden')) {
+                if (e.key === 'Escape') closeFullscreenViewer();
+                if (e.key === 'ArrowLeft') viewerNavigate(-1);
+                if (e.key === 'ArrowRight') viewerNavigate(1);
+            } else if (!modal.classList.contains('hidden')) {
+                if (e.key === 'Escape') closeCategoryGallery();
+            }
+        });
+    </script>
+</body>
+
+</html>

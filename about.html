@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <!-- Google Search Console Verification Meta Tag -->
+    <meta name="google-site-verification" content="YOUR_GSC_VERIFICATION_CODE_HERE" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | BJ Architects - Led by Akhter Ali</title>
+
+    <!-- Meta & SEO Setup for GSC -->
+    <meta name="description"
+        content="Learn about BJ Architects & Founder Akhter Ali. 13+ years of global excellence in 3D BIM modeling, high-rise apartments, luxury residential, commercial architecture, and turnkey home services.">
+    <meta name="keywords"
+        content="Akhter Ali Architect, BJ Architects About, Remote Architecture Studio, BIM Modeling Experts, Saudi Arabia Architecture Firm, Global Interior Designers">
+    <meta name="author" content="BJ Architects">
+    <meta property="og:title" content="About BJ Architects | 13+ Years of Global Excellence">
+    <meta property="og:description"
+        content="Discover our journey, architectural philosophy, and turnkey execution standards.">
+    <meta property="og:image" content="./Bj logo.jpg">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            DEFAULT: '#D4AF37',
+                            light: '#F3E5AB',
+                            dark: '#AA7C11'
+                        },
+                        darkbg: '#0A0A0B'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- AOS Animation Library CDN -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #FFF 0%, #D4AF37 50%, #AA7C11 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gold-border-glow {
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.15);
+        }
+
+        .gold-border-glow:hover {
+            border: 1px solid rgba(212, 175, 55, 0.8);
+            box-shadow: 0 0 25px rgba(212, 175, 55, 0.4);
+        }
+
+        .glass-panel {
+            background: rgba(18, 18, 20, 0.65);
+            backdrop-filter: blur(12px);
+        }
+
+        .video-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: -2;
+            object-fit: cover;
+            filter: brightness(0.6) contrast(1.1);
+            /* Brightness thodi barha di hai */
+        }
+    </style>
+
+    <!-- Schema.org for Search Engine Indexing -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AboutPage",
+      "mainEntity": {
+        "@type": "ArchitecturalFirm",
+        "name": "BJ Architects",
+        "founder": {
+          "@type": "Person",
+          "name": "Akhter Ali",
+          "sameAs": "https://www.linkedin.com/in/akhter-ali-2a2a12246/"
+        },
+        "foundingDate": "2013",
+        "description": "Providing global architectural planning, 3D BIM modelling, commercial floor plans, landscape, and turnkey home services."
+      }
+    }
+    </script>
+</head>
+
+<body class="bg-darkbg text-gray-200 font-sans antialiased selection:bg-gold selection:text-black">
+
+    <!-- Ambient Looping Background Video -->
+    <video autoplay loop muted playsinline class="video-bg">
+        <source src="./final bg video about.mp4" type="video/mp4">
+    </video>
+    <!-- Light Overlay to make text readable but show video clearly -->
+    <div class="fixed inset-0 bg-black/50 -z-10"></div>
+
+    <!-- TOP BAR -->
+    <div class="bg-black/90 border-b border-gold/20 text-xs py-2 px-6 z-50 relative">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-4">
+            <div class="flex items-center gap-6">
+                <a href="mailto:bjarchitects.pk@gmail.com" class="flex items-center gap-2 hover:text-gold transition">
+                    <i data-lucide="mail" class="w-3.5 h-3.5 text-gold"></i>
+                    bjarchitects.pk@gmail.com
+                </a>
+                <a href="https://wa.me/923084858052" target="_blank"
+                    class="flex items-center gap-2 hover:text-gold transition">
+                    <i data-lucide="phone" class="w-3.5 h-3.5 text-gold"></i>
+                    +92 308 4858052
+                </a>
+            </div>
+            <div class="hidden md:flex items-center gap-4 text-gray-400">
+                <span class="flex items-center gap-1"><i data-lucide="award" class="w-3.5 h-3.5 text-gold"></i> 13+
+                    Years Global Experience</span>
+                <span>|</span>
+                <span>UAE, KSA, AUS</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN NAVIGATION -->
+    <nav class="sticky top-0 z-40 glass-panel border-b border-white/10 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex justify-between items-center">
+
+            <!-- Logo Section -->
+            <a href="index.html" class="flex items-center gap-3 group">
+                <img src="./Bj logo.jpg" alt="BJ Architects Logo"
+                    class="h-10 sm:h-12 w-auto object-contain rounded border border-gold/40 group-hover:scale-105 transition duration-300">
+                <div>
+                    <span class="block text-base sm:text-lg font-bold tracking-wider gold-gradient-text uppercase leading-tight">BJ Architects</span>
+                    <span class="block text-[9px] sm:text-[10px] tracking-widest text-gray-400 uppercase">Design | Build | Inspire</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <div class="hidden lg:flex items-center space-x-7 xl:space-x-8 text-sm font-medium">
+                <a href="index.html" class="text-gray-300 hover:text-gold transition py-1">Home</a>
+                <a href="about.html" class="text-gold font-semibold transition py-1">About Us</a>
+                <a href="services.html" class="text-gray-300 hover:text-gold transition py-1">Services</a>
+                <a href="projects.html" class="text-gray-300 hover:text-gold transition py-1">Projects</a>
+                <a href="contact.html" class="text-gray-300 hover:text-gold transition py-1">Contact</a>
+            </div>
+
+            <!-- Header Action CTA & Mobile Toggle -->
+            <div class="flex items-center gap-3">
+                <a href="contact.html"
+                    class="hidden sm:inline-flex px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs font-bold uppercase tracking-wider text-black bg-gradient-to-r from-gold via-gold-light to-gold-dark hover:brightness-110 transition shadow-lg shadow-gold/20">
+                    Get Proposal
+                </a>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle navigation menu"
+                    class="lg:hidden flex items-center justify-center w-10 h-10 rounded-lg border border-gold/30 text-gold hover:border-gold hover:bg-gold/10 transition focus:outline-none">
+                    <svg id="menu-icon-open" class="w-6 h-6 block" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                    <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile & Tablet Menu Dropdown -->
+        <div id="mobile-menu-dropdown" class="hidden lg:hidden border-t border-white/10 bg-[#0d0d10]/95 backdrop-blur-xl px-5 py-4 transition-all duration-300 shadow-2xl">
+            <div class="flex flex-col space-y-1.5">
+                <a href="index.html" class="flex items-center justify-between px-3.5 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:text-gold hover:bg-white/5 transition">
+                    <span>Home</span>
+                    <i data-lucide="chevron-right" class="w-4 h-4 text-gold/50"></i>
+                </a>
+                <a href="about.html" class="flex items-center justify-between px-3.5 py-2.5 rounded-lg text-sm font-medium text-gold bg-gold/10 border border-gold/20 transition">
+                    <span>About Us</span>
+                    <i data-lucide="chevron-right" class="w-4 h-4 text-gold"></i>
+                </a>
+                <a href="services.html" class="flex items-center justify-between px-3.5 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:text-gold hover:bg-white/5 transition">
+                    <span>Services</span>
+                    <i data-lucide="chevron-right" class="w-4 h-4 text-gold/50"></i>
+                </a>
+                <a href="projects.html" class="flex items-center justify-between px-3.5 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:text-gold hover:bg-white/5 transition">
+                    <span>Projects</span>
+                    <i data-lucide="chevron-right" class="w-4 h-4 text-gold/50"></i>
+                </a>
+                <a href="contact.html" class="flex items-center justify-between px-3.5 py-2.5 rounded-lg text-sm font-medium text-gray-200 hover:text-gold hover:bg-white/5 transition">
+                    <span>Contact</span>
+                    <i data-lucide="chevron-right" class="w-4 h-4 text-gold/50"></i>
+                </a>
+
+                <div class="pt-3 mt-1 border-t border-white/10 flex flex-col gap-2">
+                    <a href="contact.html" class="w-full text-center py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider text-black bg-gradient-to-r from-gold via-gold-light to-gold-dark hover:brightness-110 transition shadow-lg shadow-gold/20">
+                        Get Proposal
+                    </a>
+                    <a href="https://wa.me/923084858052" target="_blank" class="w-full flex items-center justify-center gap-2 py-2 rounded-xl text-xs font-semibold text-gold border border-gold/30 hover:bg-gold/10 transition">
+                        <i data-lucide="phone" class="w-3.5 h-3.5"></i> +92 308 4858052 (WhatsApp)
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO / BANNER SECTION -->
+    <section class="py-20 px-6 text-center">
+        <div class="max-w-4xl mx-auto" data-aos="fade-up">
+            <span
+                class="inline-block px-4 py-1.5 rounded-full glass-panel border border-gold/40 text-xs font-semibold tracking-widest text-gold uppercase mb-4">
+                13+ Years Architectural Heritage
+            </span>
+            <h1 class="text-4xl sm:text-6xl font-extrabold uppercase tracking-tight mb-6">
+            About<span class="gold-gradient-text"> BJ Architects <sup class="text-xs font-extrabold text-amber-400"> Pvt . Ltd</sup></span>
+            </h1>
+            <div class="max-w-2xl mx-auto bg-black/60 p-4 rounded-xl border border-white/5">
+
+                <p class="text-gray-300 text-sm leading-relaxed">
+                    Registered as a premier private limited architectural and engineering firm, <strong>BJ Architects (Pvt) Ltd</strong> has spent over 13 years redefining modern spaces across Saudi Arabia, the UAE, Australia, and Pakistan. We bridge the gap between creative architectural vision and rigorous structural execution.
+                </p><br>
+                <p class="text-gray-300 text-sm leading-relaxed">
+                Specializing in LOD 300 to 500 Revit BIM modeling, high-rise commercial planning, and luxury residential turnkey construction, our multidisciplinary team of architects, structural engineers, and interior designers manage complex projects from concept to completion.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOUNDER & CEO PROFILE SECTION -->
+    <section class="py-16 px-6">
+        <div class="max-w-6xl mx-auto glass-panel p-8 sm:p-12 rounded-3xl border border-gold/30 gold-border-glow"
+            data-aos="fade-up">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+                <div class="lg:col-span-5 text-center">
+                    <div class="relative inline-block">
+                        <img src="akhter.jpeg" alt="Akhter Ali - Principal Architect"
+                            class="w-64 h-64 object-cover rounded-2xl border-2 border-gold mx-auto shadow-2xl">
+                        <div
+                            class="absolute -bottom-4 right-4 bg-gold text-black text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+                            Founder & CEO
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 space-y-5">
+                    <span class="text-xs uppercase tracking-widest text-gold font-bold">Leadership Spotlight</span>
+                    <h2 class="text-3xl font-bold">Akhter Ali</h2>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        With over 13 years of extensive experience in architectural master planning, interior
+                        design, and 3D BIM execution, Akhter Ali has spearheaded BJ Architects into an international
+                        design studio.
+                    </p>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Having collaborated with leading multi-national engineering firms and private clients across
+                        Saudi Arabia, UAE, Australia, Kenya, the UK, and Pakistan, Akhter focuses on bridging complex
+                        structural BIM standards with modern luxury aesthetics.
+                    </p>
+
+                    <div class="pt-4 flex flex-wrap gap-4 items-center">
+                        <a href="https://www.linkedin.com/in/akhter-ali-2a2a12246/" target="_blank"
+                            class="px-6 py-3 rounded-full bg-gold text-black font-bold text-xs uppercase tracking-wider hover:bg-gold-light transition flex items-center gap-2">
+                            <i data-lucide="linkedin" class="w-4 h-4"></i> View LinkedIn Profile
+                        </a>
+                        <a href="https://wa.me/923084858052" target="_blank"
+                            class="px-6 py-3 rounded-full border border-white/20 hover:border-gold text-white font-semibold text-xs uppercase tracking-wider transition">
+                            Direct Consultation
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- OUR CORE VALUES / WHY CHOOSE US -->
+    <section class="py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl sm:text-4xl font-bold uppercase tracking-wider">Why International Clients <span
+                        class="gold-gradient-text">Trust Us</span></h2>
+                <p class="text-gray-400 text-xs mt-2">Delivering precision architectural plans and turnkey models
+                    seamlessly across time zones.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <div class="glass-panel p-8 rounded-2xl gold-border-glow" data-aos="fade-up" data-aos-delay="100">
+                    <div class="p-3 bg-gold/10 rounded-lg text-gold w-max mb-6">
+                        <i data-lucide="globe-2" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Remote Architectural Mastery</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        Full remote spatial capability. We seamlessly coordinate 2D proposal drawings, 3D renders, and
+                        BIM workflows with overseas contractors.
+                    </p>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl gold-border-glow" data-aos="fade-up" data-aos-delay="200">
+                    <div class="p-3 bg-gold/10 rounded-lg text-gold w-max mb-6">
+                        <i data-lucide="box" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Advanced 3D BIM Modelling</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        Eliminating structural clashes before construction begins. High-precision Level of Development
+                        (LOD) modelling for commercial buildings.
+                    </p>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl gold-border-glow" data-aos="fade-up" data-aos-delay="300">
+                    <div class="p-3 bg-gold/10 rounded-lg text-gold w-max mb-6">
+                        <i data-lucide="key" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">End-to-End Turnkey Services</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        From initial spatial planning to interior fit-outs and final execution, we deliver stress-free
+                        turnkey solutions.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- TARGET COUNTRIES BADGES WITH DIRECT PROJECT LINKS -->
+    <section class="py-16 border-y border-gold/20 glass-panel px-6 text-center">
+        <div class="max-w-7xl mx-auto" data-aos="fade-up">
+            <span class="text-xs font-bold uppercase tracking-widest text-gold mb-2 block">Proven Overseas Track
+                Record</span>
+            <h3 class="text-2xl font-bold uppercase tracking-wider text-white mb-3">Global Project Footprint</h3>
+            <p class="text-gray-400 text-xs max-w-xl mx-auto mb-8">
+                Click on any region below to explore our live 3D renders, BIM models, and architectural proposals
+                delivered for clients in that country:
+            </p>
+
+            <!-- Interactive Linked Badges -->
+            <div class="flex flex-wrap justify-center items-center gap-4 sm:gap-6 text-sm font-semibold">
+
+                <!-- Saudi Arabia -->
+                <a href="https://www.behance.net/bjarchitects" target="_blank"
+                    class="px-5 py-3 rounded-xl bg-black/80 border border-gold/40 text-gray-200 hover:text-gold hover:border-gold hover:scale-105 transition duration-300 flex items-center gap-2 shadow-lg shadow-gold/5">
+                    <span>🇸🇦</span>
+                    <span>Saudi Arabia Projects</span>
+                    <i data-lucide="external-link" class="w-3.5 h-3.5 text-gold"></i>
+                </a>
+
+                <!-- UAE -->
+                <a href="https://www.behance.net/bjarchitects" target="_blank"
+                    class="px-5 py-3 rounded-xl bg-black/80 border border-gold/40 text-gray-200 hover:text-gold hover:border-gold hover:scale-105 transition duration-300 flex items-center gap-2 shadow-lg shadow-gold/5">
+                    <span>🇦🇪</span>
+                    <span>UAE / Dubai Renders</span>
+                    <i data-lucide="external-link" class="w-3.5 h-3.5 text-gold"></i>
+                </a>
+
+                <!-- Australia -->
+                <a href="https://www.behance.net/bjarchitects" target="_blank"
+                    class="px-5 py-3 rounded-xl bg-black/80 border border-gold/40 text-gray-200 hover:text-gold hover:border-gold hover:scale-105 transition duration-300 flex items-center gap-2 shadow-lg shadow-gold/5">
+                    <span>🇦🇺</span>
+                    <span>Australia Villa Plans</span>
+                    <i data-lucide="external-link" class="w-3.5 h-3.5 text-gold"></i>
+                </a>
+
+                <!-- Pakistan -->
+                <a href="https://www.behance.net/bjarchitects" target="_blank"
+                    class="px-5 py-3 rounded-xl bg-black/80 border border-gold/40 text-gray-200 hover:text-gold hover:border-gold hover:scale-105 transition duration-300 flex items-center gap-2 shadow-lg shadow-gold/5">
+                    <span>🇵🇰</span>
+                    <span>Turnkey Homes Pakistan</span>
+                    <i data-lucide="external-link" class="w-3.5 h-3.5 text-gold"></i>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- RICH FOOTER WITH INTERNAL LINKS & BRANDING -->
+    <footer class="bg-black border-t border-gold/20 pt-16 pb-8 px-6 text-xs text-gray-400">
+        <div
+            class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-white/10">
+
+            <div class="lg:col-span-2 space-y-4">
+                <div class="flex items-center gap-3">
+                    <img src="./Bj logo.jpg" alt="BJ Architects Logo" class="h-10 w-auto rounded border border-gold/30">
+                    <div>
+                        <span class="block text-base font-bold gold-gradient-text uppercase">BJ ARCHITECTS</span>
+                        <span class="block text-[10px] tracking-widest text-gold/80 uppercase">Design | Build |
+                            Inspire</span>
+                    </div>
+                </div>
+                <p class="text-gray-400 text-xs leading-relaxed max-w-sm">
+                    13+ years of global architectural design, 3D BIM modelling, commercial high-rise floor plans, and
+                    turnkey luxury services.
+                </p>
+                <div class="pt-2 border-t border-white/10">
+                    <p class="text-xs text-gray-300 font-semibold">Founder & CEO:</p>
+                    <a href="https://www.linkedin.com/in/akhter-ali-2a2a12246/" target="_blank"
+                        class="text-gold font-bold hover:underline flex items-center gap-1.5 mt-0.5">
+                        Akhter Ali <i data-lucide="external-link" class="w-3 h-3"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h4
+                    class="text-sm font-bold text-white uppercase tracking-wider mb-4 border-b border-gold/40 pb-1 w-max">
+                    Services</h4>
+                <ul class="space-y-2.5">
+                    <li><a href="index.html#services" class="hover:text-gold transition">3D BIM Modelling</a></li>
+                    <li><a href="index.html#services" class="hover:text-gold transition">Architecture Planning</a></li>
+                    <li><a href="index.html#services" class="hover:text-gold transition">Interior Spatial Design</a>
+                    </li>
+                    <li><a href="index.html#services" class="hover:text-gold transition">High-Rise & Apartments</a></li>
+                    <li><a href="index.html#services" class="hover:text-gold transition">Landscape Architecture</a></li>
+                    <li><a href="index.html#services" class="hover:text-gold transition">Turnkey Home Execution</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4
+                    class="text-sm font-bold text-white uppercase tracking-wider mb-4 border-b border-gold/40 pb-1 w-max">
+                    Projects & Portfolio</h4>
+                <ul class="space-y-2.5">
+                    <li><a href="https://www.behance.net/bjarchitects" target="_blank"
+                            class="hover:text-gold transition">Commercial Buildings</a></li>
+                    <li><a href="https://www.behance.net/bjarchitects" target="_blank"
+                            class="hover:text-gold transition">High-Rise Apartments</a></li>
+                    <li><a href="https://www.behance.net/bjarchitects" target="_blank"
+                            class="hover:text-gold transition">Saudi & Dubai Luxury Renders</a></li>
+                    <li><a href="https://www.behance.net/bjarchitects" target="_blank"
+                            class="hover:text-gold transition">Proposal Floor Plans</a></li>
+                    <li><a href="https://www.behance.net/bjarchitects" target="_blank"
+                            class="text-gold font-semibold hover:underline">Full Behance Showcase ↗</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4
+                    class="text-sm font-bold text-white uppercase tracking-wider mb-4 border-b border-gold/40 pb-1 w-max">
+                    Direct Contact</h4>
+                <ul class="space-y-3">
+                    <li class="flex items-start gap-2">
+                        <i data-lucide="mail" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i>
+                        <a href="mailto:bjarchitects.pk@gmail.com"
+                            class="hover:text-gold transition break-all">bjarchitects.pk@gmail.com</a>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i data-lucide="phone" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i>
+                        <a href="https://wa.me/923084858052" target="_blank" class="hover:text-gold transition">+92 308
+                            4858052</a>
+                    </li>
+                    <li class="flex items-start gap-2 text-gray-400">
+                        <i data-lucide="globe" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i>
+                        <span>Remote Project Delivery Worldwide</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="max-w-7xl mx-auto pt-6 flex flex-col md:flex-row justify-between items-center gap-4 text-[11px]">
+            <p>© 2026 BJ Architects | Led by Akhter Ali. All Rights Reserved.</p>
+            <div class="flex space-x-6">
+                <a href="https://www.instagram.com/bjarchitects" target="_blank" class="hover:text-gold">Instagram</a>
+                <a href="https://www.facebook.com/bjarchitects" target="_blank" class="hover:text-gold">Facebook</a>
+                <a href="https://www.linkedin.com/in/akhter-ali-2a2a12246/" target="_blank"
+                    class="hover:text-gold">LinkedIn</a>
+                <a href="https://www.fiverr.com/bj_architects/buying" target="_blank" class="hover:text-gold">Fiverr</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenuDropdown = document.getElementById('mobile-menu-dropdown');
+        const iconOpen = document.getElementById('menu-icon-open');
+        const iconClose = document.getElementById('menu-icon-close');
+
+        if (mobileMenuBtn && mobileMenuDropdown) {
+            mobileMenuBtn.addEventListener('click', () => {
+                const isHidden = mobileMenuDropdown.classList.contains('hidden');
+                if (isHidden) {
+                    mobileMenuDropdown.classList.remove('hidden');
+                    if (iconOpen) iconOpen.classList.add('hidden');
+                    if (iconClose) iconClose.classList.remove('hidden');
+                } else {
+                    mobileMenuDropdown.classList.add('hidden');
+                    if (iconOpen) iconOpen.classList.remove('hidden');
+                    if (iconClose) iconClose.classList.add('hidden');
+                }
+                if (window.lucide) lucide.createIcons();
+            });
+        }
+    </script>
+</body>
+
+</html>
